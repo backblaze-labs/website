@@ -6189,6 +6189,152 @@
           "support": "Open an issue on the GitHub repository; there is no SLA."
         }
       }
+    },
+    {
+      "id": "vllm-object-storage-model-serving",
+      "title": "vLLM Object Storage Model Serving",
+      "tagline": "Serve pinned LLM revisions with vLLM streaming weights from B2.",
+      "description": "A FastAPI and Next.js sample that publishes Hugging Face models at an exact source commit to Backblaze B2 with a SHA-256 manifest, serves them with real vLLM streaming the weights over the S3 API through Run:ai Model Streamer, and switches the served revision by changing the prefix.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["python", "typescript"],
+      "url": "https://github.com/backblaze-b2-samples/vllm-object-storage-model-serving",
+      "tags": [
+        "vllm",
+        "model-serving",
+        "llm-inference",
+        "runai-model-streamer",
+        "huggingface",
+        "backblaze-b2"
+      ],
+      "repo": "backblaze-b2-samples/vllm-object-storage-model-serving",
+      "detail": {
+        "metaDescription": "Serve pinned LLM revisions with vLLM straight from Backblaze B2: publish models at an exact commit with a SHA-256 manifest and stream weights over the S3 API.",
+        "audience": "Developers and AI coding agents who serve open models with vLLM and want every exact model version kept in one bucket they control, loaded by a host with only a read-only key and a prefix.",
+        "license": {
+          "name": "MIT",
+          "url": "https://github.com/backblaze-b2-samples/vllm-object-storage-model-serving/blob/main/LICENSE"
+        },
+        "techStack": [
+          {
+            "name": "vLLM 0.34.0",
+            "role": "OpenAI-compatible model server, run as a CPU container or on a CUDA host"
+          },
+          {
+            "name": "Run:ai Model Streamer 0.17.3",
+            "role": "Streams safetensors weights from the B2 prefix into memory over S3 range requests"
+          },
+          {
+            "name": "FastAPI (Python 3.12+)",
+            "role": "Control API and CLI for publishing, verifying, serving and switching revisions"
+          },
+          {
+            "name": "boto3",
+            "role": "Uploads, checksum verification, Library and bucket explorer over the S3-compatible API"
+          },
+          {
+            "name": "huggingface_hub",
+            "role": "Downloads a model repository at a pinned source commit"
+          },
+          {
+            "name": "Next.js 16 and React 19",
+            "role": "Dashboard UI with Tailwind v4, shadcn/ui and TanStack Query"
+          },
+          {
+            "name": "Docker",
+            "role": "Runs the pinned linux/arm64 vLLM CPU image"
+          },
+          {
+            "name": "Backblaze B2",
+            "role": "S3-compatible storage for every pinned revision and its manifest"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/vllm-object-storage-model-serving-1.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Dashboard with model, revision and stored-bytes metrics, serving state, recent revisions and the last prompt",
+            "caption": "Models, revisions and bytes stored on B2, the serving state, recent revisions and the last prompt with the revision that answered."
+          },
+          {
+            "src": "/screenshots/vllm-object-storage-model-serving-2.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Model Revisions table listing two pinned SmolLM2 revisions, one serving",
+            "caption": "Every pinned revision under its own B2 prefix, with size, license, publish time and which one vLLM is serving."
+          },
+          {
+            "src": "/screenshots/vllm-object-storage-model-serving-3.webp",
+            "width": 1600,
+            "height": 1501,
+            "alt": "Revision detail with source commit, S3 URI, per-file SHA-256 checksums and the b2-manifest.json",
+            "caption": "One revision's source commit, s3:// prefix, per-file SHA-256 checksums and manifest, with serve, verify and delete actions."
+          },
+          {
+            "src": "/screenshots/vllm-object-storage-model-serving-4.webp",
+            "width": 1600,
+            "height": 1251,
+            "alt": "Serving page with a ready vLLM server, the prompt playground answer and the loader log",
+            "caption": "A ready vLLM server streaming weights from the B2 prefix, the revision switcher, a prompt answered by the named revision, and the loader log."
+          },
+          {
+            "src": "/screenshots/vllm-object-storage-model-serving-5.webp",
+            "width": 1600,
+            "height": 1323,
+            "alt": "Library listing every object of two revisions grouped by model and revision",
+            "caption": "Every object under the models root, grouped by model and revision and tagged as weights, tokenizer, config, license or manifest."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/vllm-object-storage-model-serving.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Pinned revisions on B2",
+            "description": "Publishes an open model at an exact 40-hex source commit to its own prefix, file for file, and writes a SHA-256 manifest last so an incomplete prefix is never served."
+          },
+          {
+            "title": "Real vLLM, weights streamed from the bucket",
+            "description": "Runs vllm serve on an s3:// prefix with the Run:ai streamer load format, with no weight volume and no Hugging Face cache in the container."
+          },
+          {
+            "title": "Which revision answered",
+            "description": "Readiness requires vLLM's /v1/models root to equal the selected s3:// URI, and every prompt result names the revision that produced it."
+          },
+          {
+            "title": "Revision switch by prefix",
+            "description": "Picking another revision restarts the server on the new prefix and repeats the same checks; no files are copied."
+          },
+          {
+            "title": "Checksum verification",
+            "description": "Re-reads every file of a revision from B2 and compares SHA-256 and size with the manifest. Only safetensors weights are published, never pickle formats."
+          },
+          {
+            "title": "Library, bucket explorer and dashboard",
+            "description": "Browse models, revisions, files and manifests, preview or delete any object, and see stored bytes and serving state at a glance."
+          }
+        ],
+        "useWhen": [
+          "You serve open models with vLLM and want each exact model version pinned to a source commit in a bucket you control.",
+          "Serving hosts should load weights straight from object storage with only a read-only key and a prefix, without a mirror service or per-host copy step.",
+          "You need to switch the served model revision and confirm which revision answered each prompt.",
+          "You want SHA-256 checksums for every published model file and a way to re-verify them from storage."
+        ],
+        "avoidWhen": [
+          "You want to edit a published revision in place: revisions are immutable by design, so a change means publishing a new revision.",
+          "Your clients expect the Hugging Face Hub API (from_pretrained or snapshot_download) and cannot take an s3:// path: a Hub-compatible mirror reached through HF_ENDPOINT fits better.",
+          "You need every loader request attributed by user agent: the Run:ai native S3 client that streams weight byte ranges sends no app user agent.",
+          "You want a validated GPU deployment or benchmark numbers: the validated path is the CPU container, the CUDA path is documented but not validated, and load times are not performance claims.",
+          "You are working on training data, checkpointing or model registration rather than serving: see b2-model-training-reference-architectures."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report defects and feature requests through the GitHub repository's issues; there is no SLA."
+        }
+      }
     }
   ]
 }
