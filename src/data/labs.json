@@ -6335,6 +6335,164 @@
           "support": "Report defects and feature requests through the GitHub repository's issues; there is no SLA."
         }
       }
+    },
+    {
+      "id": "litdata-small-file-packing",
+      "title": "LitData Small File Packing",
+      "tagline": "Pack millions of small sensor files into LitData chunks on B2 and stream them.",
+      "description": "Pack millions of small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2 (S3-compatible API), then stream shuffled batches into PyTorch training on CUDA, MPS or CPU. FastAPI and Next.js sample app with random item access and a benchmark of packed reads against one request per file.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "tags": [
+        "backblaze-b2",
+        "litdata",
+        "pytorch",
+        "small-files",
+        "streaming-dataset",
+        "robotics",
+        "lidar",
+        "sensor-data"
+      ],
+      "languages": ["python", "typescript"],
+      "url": "https://github.com/backblaze-b2-samples/litdata-small-file-packing",
+      "repo": "backblaze-b2-samples/litdata-small-file-packing",
+      "detail": {
+        "metaDescription": "Pack small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2, then stream shuffled batches into PyTorch training on any host.",
+        "audience": "Developers and AI coding agents whose training data is many small objects in S3-compatible storage and who want to see what packing does before changing their pipeline.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "LitData 0.2.76",
+            "role": "optimize packs files into chunks; StreamingDataset and StreamingDataLoader read them"
+          },
+          {
+            "name": "PyTorch",
+            "role": "Small model trained from streamed batches on CUDA, Apple MPS or CPU"
+          },
+          {
+            "name": "FastAPI + Pydantic v2",
+            "role": "Layered Python API, background jobs and run reports"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible storage for raw files, packed versions and reports"
+          },
+          {
+            "name": "Next.js 16 + React 19",
+            "role": "Dashboard, datasets, chunk explorer and run pages"
+          },
+          {
+            "name": "Tailwind v4 + shadcn/ui + Recharts",
+            "role": "Interface primitives and loss and throughput charts"
+          },
+          {
+            "name": "NumPy + Pillow",
+            "role": "Synthetic lidar sweeps and camera frames"
+          },
+          {
+            "name": "pnpm workspaces",
+            "role": "TypeScript and Python monorepo workflow"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/litdata-small-file-packing-1.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Dashboard with dataset totals, throughput, read comparison and the latest training loss",
+            "caption": "Dataset, item and chunk totals, the latest throughput and packed-vs-per-file read time, the latest loss curve and recent runs."
+          },
+          {
+            "src": "/screenshots/litdata-small-file-packing-2.webp",
+            "width": 1600,
+            "height": 2231,
+            "alt": "Datasets list with source, item count, versions and status",
+            "caption": "Every sensor corpus in the bucket with its source, item count, packed versions and status."
+          },
+          {
+            "src": "/screenshots/litdata-small-file-packing-3.webp",
+            "width": 1600,
+            "height": 2389,
+            "alt": "Dataset detail with versions, chunk explorer and an item read through StreamingDataset",
+            "caption": "Packed versions, the chunk explorer, and the item inspector reading one camera frame, lidar sweep and telemetry record by position with a checksum check."
+          },
+          {
+            "src": "/screenshots/litdata-small-file-packing-4.webp",
+            "width": 1600,
+            "height": 3243,
+            "alt": "Runs list with kind, device, throughput and final loss",
+            "caption": "Every training and read-comparison run with its device, throughput and final loss."
+          },
+          {
+            "src": "/screenshots/litdata-small-file-packing-5.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Training run report with exactly-once check and loss curve",
+            "caption": "Throughput, the exactly-once check and the loss curve of a model trained by streaming batches from B2."
+          },
+          {
+            "src": "/screenshots/litdata-small-file-packing-6.webp",
+            "width": 1600,
+            "height": 1074,
+            "alt": "Benchmark run comparing packed LitData reads with one GET per file",
+            "caption": "A cold packed epoch against one GET per raw file on the same 2,000 items, with request counts and read times."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/litdata-small-file-packing.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Generate and pack datasets",
+            "description": "Generate a labeled synthetic corpus of camera, lidar and telemetry files, or point at an existing raw prefix, and pack it with LitData optimize into versioned chunks plus index.json."
+          },
+          {
+            "title": "Chunk explorer",
+            "description": "Browse one dataset version's chunks, its index and the raw files they were packed from."
+          },
+          {
+            "title": "Item inspector",
+            "description": "Read the item at any position through StreamingDataset random access, fetching only that item's bytes with ranged GETs and checking its checksum against the raw manifest."
+          },
+          {
+            "title": "Streaming training",
+            "description": "Stream shuffled batches with StreamingDataLoader into a small PyTorch model on CUDA, Apple MPS or CPU."
+          },
+          {
+            "title": "Read comparison",
+            "description": "Time a cold packed epoch against one GET per raw file on the same items, with request counts and bytes read."
+          },
+          {
+            "title": "Run reports",
+            "description": "Each run stores counts, timings, the loss curve, a checkpoint and an exactly-once check in the bucket."
+          },
+          {
+            "title": "Same code on any host",
+            "description": "A CLI drives the same service layer from a terminal, so a GPU VM can train from a dataset packed on a laptop, and its runs show up in the web UI."
+          }
+        ],
+        "useWhen": [
+          "Your training data is many small files in S3-compatible storage and per-request overhead dominates each epoch.",
+          "You want to pack a corpus once and stream the same dataset version from B2 to any host, with no copy step or shared filesystem.",
+          "You need random access to individual items as well as shuffled streaming for training.",
+          "You want a readable end-to-end reference: generator, packer, loader, model and reports, plus a CLI that runs the same code on a laptop or a GPU VM."
+        ],
+        "avoidWhen": [
+          "You need a training framework, distributed training, hyperparameter tuning or convergence guarantees.",
+          "You need a hosted service, user accounts or authentication without further engineering.",
+          "You already standardize on WebDataset tar shards: see the WebDataset streaming PyTorch training sample instead.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
