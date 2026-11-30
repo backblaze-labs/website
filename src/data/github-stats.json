@@ -6,10 +6,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 23,
-    "stars": 4,
+    "stars": 5,
     "updated": "2026-11-27T22:42:09Z",
     "repo": "backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
-    "fetchedAt": "2026-11-28T07:04:52.330Z"
+    "fetchedAt": "2026-11-30T07:08:13.905Z"
   },
   "agent-backup-core": {
     "archived": false,
@@ -266,14 +266,14 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 71,
+    "forks": 72,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 21,
+    "openIssues": 23,
     "stars": 15,
     "updated": "2026-11-20T00:25:35Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-11-28T07:04:52.138Z"
+    "fetchedAt": "2026-11-30T07:08:13.762Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -338,14 +338,14 @@
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 70,
+    "forks": 73,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 23,
+    "openIssues": 26,
     "stars": 47,
     "updated": "2026-11-20T00:25:40Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-11-29T07:04:59.671Z"
+    "fetchedAt": "2026-11-30T07:08:13.762Z"
   },
   "b2-action": {
     "archived": false,
@@ -367,9 +367,9 @@
     "license": "MIT",
     "openIssues": 59,
     "stars": 49,
-    "updated": "2026-11-29T03:16:20Z",
+    "updated": "2026-11-29T19:24:21Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-11-29T07:04:59.900Z"
+    "fetchedAt": "2026-11-30T07:08:14.183Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -590,14 +590,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4088,
+    "forks": 4087,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 609,
-    "stars": 17224,
-    "updated": "2026-11-27T13:58:40Z",
+    "openIssues": 605,
+    "stars": 17226,
+    "updated": "2026-11-30T06:49:19Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-11-29T07:04:59.674Z"
+    "fetchedAt": "2026-11-30T07:08:13.770Z"
   },
   "data-encryption": {
     "archived": false,
@@ -878,14 +878,14 @@
   "genblaze": {
     "archived": false,
     "description": "Genblaze is an open source Python SDK for orchestrating generative AI media pipelines across video, audio, and image providers with built in provenance for every output.",
-    "forks": 32,
+    "forks": 33,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 31,
-    "stars": 546,
+    "openIssues": 33,
+    "stars": 545,
     "updated": "2026-11-26T05:43:49Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-11-27T07:05:33.327Z"
+    "fetchedAt": "2026-11-30T07:08:13.770Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1202,14 +1202,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6676,
+    "forks": 6682,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2297,
-    "stars": 29010,
-    "updated": "2026-11-29T05:52:13Z",
+    "openIssues": 2300,
+    "stars": 29022,
+    "updated": "2026-11-30T07:06:45Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-11-29T07:04:59.674Z"
+    "fetchedAt": "2026-11-30T07:08:13.770Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1661,11 +1661,11 @@
     "forks": 5,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 17,
-    "updated": "2026-11-28T20:02:05Z",
+    "updated": "2026-11-29T14:01:27Z",
     "repo": "backblaze-b2-samples/vibe-coding-starter-kit",
-    "fetchedAt": "2026-11-29T07:04:59.671Z"
+    "fetchedAt": "2026-11-30T07:08:13.762Z"
   },
   "video-semantic-search": {
     "archived": false,
