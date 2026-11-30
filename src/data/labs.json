@@ -6493,6 +6493,154 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "flux-generated-image-storage",
+      "title": "FLUX Generated Image Storage",
+      "tagline": "Generate FLUX.1 [schnell] images and keep every output in B2.",
+      "description": "Store FLUX.1 [schnell] images in Backblaze B2 through the S3-compatible API. Each user gets a JSONL manifest, older outputs move to an archive prefix, images are served by short-lived presigned links, and a user's images can be erased on request with an audit record. Built with FastAPI, Diffusers and Next.js.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "tags": [
+        "backblaze-b2",
+        "flux",
+        "diffusers",
+        "text-to-image",
+        "image-generation",
+        "presigned-url",
+        "data-lifecycle",
+        "pytorch"
+      ],
+      "languages": ["python", "typescript"],
+      "url": "https://github.com/backblaze-b2-samples/flux-generated-image-storage",
+      "repo": "backblaze-b2-samples/flux-generated-image-storage",
+      "detail": {
+        "metaDescription": "Generate FLUX.1 [schnell] images on your own GPU and keep every output in Backblaze B2: per-user manifests, archiving by age, short-lived links and audited erase.",
+        "audience": "Developers and AI coding agents who serve an open image model to many end users and must keep each user's outputs findable as they age and erasable on request.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "FLUX.1 [schnell] + Diffusers",
+            "role": "Text-to-image generation at a pinned model revision, bf16 on CUDA or a GGUF Q8_0 transformer on Apple MPS"
+          },
+          {
+            "name": "PyTorch",
+            "role": "Runs the FluxPipeline on CUDA, Apple MPS or CPU"
+          },
+          {
+            "name": "FastAPI + Pydantic v2",
+            "role": "Layered Python API for generation jobs, archiving, links and erase"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible storage for images, prompt sidecars, manifests and erase audit records"
+          },
+          {
+            "name": "Next.js 16 + React 19",
+            "role": "Generate, Library, Archive and Users pages plus a bucket explorer"
+          },
+          {
+            "name": "Tailwind v4 + shadcn/ui + TanStack Query",
+            "role": "Interface primitives and the data layer"
+          },
+          {
+            "name": "pnpm workspaces",
+            "role": "TypeScript and Python monorepo workflow"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/flux-generated-image-storage-1.webp",
+            "width": 1600,
+            "height": 1677,
+            "alt": "Library grid of FLUX-generated images with tier, user and seed on each card",
+            "caption": "Every generated image across users, filterable by user and tier, with its seed, size and recent or archive badge."
+          },
+          {
+            "src": "/screenshots/flux-generated-image-storage-2.webp",
+            "width": 1600,
+            "height": 1106,
+            "alt": "Image detail page showing a generated cabin painting next to its manifest entry",
+            "caption": "One output opened from the Library, with its full manifest entry (key, SHA-256, seed, model revision) and actions for links, archiving and delete."
+          },
+          {
+            "src": "/screenshots/flux-generated-image-storage-3.webp",
+            "width": 1600,
+            "height": 1011,
+            "alt": "Generate page with prompt, settings and a finished job with delivery links",
+            "caption": "Prompt and FLUX.1 [schnell] settings, the current job with its short-lived delivery links, and recent jobs."
+          },
+          {
+            "src": "/screenshots/flux-generated-image-storage-4.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Archive page showing a dry-run age job with proposed moves",
+            "caption": "A dry-run age job previewing which recent outputs would move to the archive prefix and their new keys."
+          },
+          {
+            "src": "/screenshots/flux-generated-image-storage-5.webp",
+            "width": 1600,
+            "height": 1602,
+            "alt": "Users page with per-user storage counts, the erase form and the erase audit log",
+            "caption": "Per-user image counts and bytes by tier, the erase form, and the audit log of completed erases."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/flux-generated-image-storage.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Image generation",
+            "description": "Generate FLUX.1 [schnell] batches on one GPU and store each PNG with its prompt metadata and provenance."
+          },
+          {
+            "title": "Image library",
+            "description": "Browse outputs by user and tier, each with its manifest entry."
+          },
+          {
+            "title": "Per-user manifest",
+            "description": "One JSONL file per user resolves every output in either the recent or the archive tier."
+          },
+          {
+            "title": "Archive age job",
+            "description": "Move older outputs to the archive prefix, with a dry run first and a verified copy before the recent copy is removed."
+          },
+          {
+            "title": "Delivery links",
+            "description": "Short-lived presigned links for recent or archived outputs, so the bucket stays private."
+          },
+          {
+            "title": "User erase",
+            "description": "Delete every version of a user's outputs and manifest, list again to prove none remain, and write an audit record."
+          },
+          {
+            "title": "Bucket explorer",
+            "description": "Browse, preview and download every object in the bucket, with metadata extraction."
+          }
+        ],
+        "useWhen": [
+          "You serve an open image model to many end users and need each user's outputs to stay findable after they age into an archive prefix.",
+          "You must erase a user's images completely on request, including old versions, and keep a record that the erase happened.",
+          "You want to deliver generated images through short-lived links from a private bucket.",
+          "You want a readable reference with a web UI and a CLI that drive the same generate, age, link and erase operations."
+        ],
+        "avoidWhen": [
+          "You need a hosted image service with user accounts, authentication or billing: users here are plain identifier strings and the API is unauthenticated.",
+          "You need multi-GPU serving, batch scheduling across hosts, image editing or image-to-image.",
+          "You need durable job history: jobs run one at a time in the API process and are lost on restart (their stored images are not).",
+          "You generate video rather than images: see the Wan video generation archive sample instead.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
