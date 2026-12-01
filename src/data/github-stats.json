@@ -5,11 +5,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 23,
+    "openIssues": 22,
     "stars": 5,
-    "updated": "2026-11-27T22:42:09Z",
+    "updated": "2026-11-30T15:27:05Z",
     "repo": "backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
-    "fetchedAt": "2026-11-30T07:08:13.905Z"
+    "fetchedAt": "2026-12-01T07:12:11.262Z"
   },
   "agent-backup-core": {
     "archived": false,
@@ -113,11 +113,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 16,
+    "openIssues": 19,
     "stars": 0,
-    "updated": "2026-11-27T23:52:57Z",
+    "updated": "2026-11-30T15:27:04Z",
     "repo": "backblaze-b2-samples/ai-product-photo-studio",
-    "fetchedAt": "2026-11-28T07:04:52.130Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "ai-rag-examples": {
     "archived": false,
@@ -139,9 +139,9 @@
     "license": "MIT",
     "openIssues": 4,
     "stars": 19,
-    "updated": "2026-11-28T02:31:31Z",
+    "updated": "2026-11-30T15:28:44Z",
     "repo": "backblaze-labs/ai-saas-starter-kit",
-    "fetchedAt": "2026-11-28T07:04:52.120Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "ai-shorts-generator": {
     "archived": false,
@@ -149,11 +149,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 7,
+    "openIssues": 6,
     "stars": 5,
-    "updated": "2026-11-27T22:56:10Z",
+    "updated": "2026-11-30T15:27:04Z",
     "repo": "backblaze-b2-samples/ai-shorts-generator",
-    "fetchedAt": "2026-11-28T07:04:52.130Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "ai-sticker-pack-generator": {
     "archived": false,
@@ -197,11 +197,11 @@
     "forks": 0,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 9,
+    "openIssues": 7,
     "stars": 1,
-    "updated": "2026-11-28T02:53:30Z",
+    "updated": "2026-11-30T14:47:05Z",
     "repo": "backblaze-b2-samples/aistore-b2-cosmos-video-curation",
-    "fetchedAt": "2026-11-28T07:04:52.578Z"
+    "fetchedAt": "2026-12-01T07:12:11.512Z"
   },
   "aistore-b2-gr00t-robotics-training": {
     "archived": false,
@@ -211,9 +211,9 @@
     "license": "Apache-2.0",
     "openIssues": 6,
     "stars": 1,
-    "updated": "2026-11-28T02:53:01Z",
+    "updated": "2026-11-30T20:37:08Z",
     "repo": "backblaze-b2-samples/aistore-b2-gr00t-robotics-training",
-    "fetchedAt": "2026-11-28T07:04:52.543Z"
+    "fetchedAt": "2026-12-01T07:12:11.562Z"
   },
   "albumentations-dataset-augmentation": {
     "archived": false,
@@ -233,11 +233,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 12,
     "stars": 0,
-    "updated": "2026-11-27T22:56:19Z",
+    "updated": "2026-11-30T15:28:46Z",
     "repo": "backblaze-b2-samples/anomalib-defect-inspection-archive",
-    "fetchedAt": "2026-11-28T07:04:52.541Z"
+    "fetchedAt": "2026-12-01T07:12:11.556Z"
   },
   "arxiv-insight-briefs-nvidia-nemotron": {
     "archived": false,
@@ -257,23 +257,23 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 1,
-    "updated": "2026-11-27T22:56:25Z",
+    "updated": "2026-11-30T15:27:19Z",
     "repo": "backblaze-b2-samples/audiosr-batch",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 72,
+    "forks": 73,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 23,
+    "openIssues": 4,
     "stars": 15,
-    "updated": "2026-11-20T00:25:35Z",
+    "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-11-30T07:08:13.762Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -281,11 +281,11 @@
     "forks": 14,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 2,
+    "openIssues": 1,
     "stars": 14,
-    "updated": "2026-11-20T00:25:53Z",
+    "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-11-29T07:04:59.671Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "awesome-image-generation": {
     "archived": false,
@@ -293,11 +293,11 @@
     "forks": 28,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 9,
+    "openIssues": 3,
     "stars": 10,
-    "updated": "2026-11-20T00:25:48Z",
+    "updated": "2026-12-01T03:41:58Z",
     "repo": "backblaze-labs/awesome-image-generation",
-    "fetchedAt": "2026-11-26T07:05:24.983Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "awesome-ml-data-pipelines": {
     "archived": false,
@@ -307,9 +307,9 @@
     "license": "CC0-1.0",
     "openIssues": 0,
     "stars": 2,
-    "updated": "2026-11-20T00:26:03Z",
+    "updated": "2026-12-01T03:42:05Z",
     "repo": "backblaze-labs/awesome-ml-data-pipelines",
-    "fetchedAt": "2026-11-20T07:05:34.879Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "awesome-multimodal-data": {
     "archived": false,
@@ -317,11 +317,11 @@
     "forks": 1,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 2,
+    "openIssues": 0,
     "stars": 3,
-    "updated": "2026-11-20T00:54:23Z",
+    "updated": "2026-12-01T03:42:11Z",
     "repo": "backblaze-labs/awesome-multimodal-data",
-    "fetchedAt": "2026-11-27T07:05:33.326Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "awesome-physical-ai": {
     "archived": false,
@@ -329,23 +329,23 @@
     "forks": 4,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 1,
+    "openIssues": 0,
     "stars": 7,
-    "updated": "2026-11-20T00:25:58Z",
+    "updated": "2026-12-01T03:42:51Z",
     "repo": "backblaze-labs/awesome-physical-ai",
-    "fetchedAt": "2026-11-27T07:05:33.326Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 73,
+    "forks": 74,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 26,
+    "openIssues": 3,
     "stars": 47,
-    "updated": "2026-11-20T00:25:40Z",
+    "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-11-30T07:08:13.762Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "b2-action": {
     "archived": false,
@@ -353,11 +353,11 @@
     "forks": 3,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 64,
+    "openIssues": 65,
     "stars": 9,
-    "updated": "2026-11-28T21:55:05Z",
+    "updated": "2026-12-01T06:06:48Z",
     "repo": "backblaze-labs/b2-action",
-    "fetchedAt": "2026-11-29T07:04:59.664Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "b2-mcp": {
     "archived": false,
@@ -366,10 +366,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 59,
-    "stars": 49,
-    "updated": "2026-11-29T19:24:21Z",
+    "stars": 50,
+    "updated": "2026-11-30T15:55:28Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-11-30T07:08:14.183Z"
+    "fetchedAt": "2026-12-01T07:12:11.202Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -377,11 +377,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 63,
+    "openIssues": 62,
     "stars": 3,
-    "updated": "2026-11-28T02:22:32Z",
+    "updated": "2026-11-30T15:03:05Z",
     "repo": "backblaze-labs/b2-vscode",
-    "fetchedAt": "2026-11-28T07:04:52.138Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "birdnet-passive-acoustic-monitoring": {
     "archived": false,
@@ -389,11 +389,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 24,
+    "openIssues": 23,
     "stars": 0,
-    "updated": "2026-11-27T22:56:30Z",
+    "updated": "2026-11-30T15:27:11Z",
     "repo": "backblaze-b2-samples/birdnet-passive-acoustic-monitoring",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "browser-upload": {
     "archived": false,
@@ -425,11 +425,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 30,
     "stars": 0,
-    "updated": "2026-11-27T22:56:35Z",
+    "updated": "2026-11-30T15:28:30Z",
     "repo": "backblaze-b2-samples/carla-sensor-data-lake",
-    "fetchedAt": "2026-11-28T07:04:52.398Z"
+    "fetchedAt": "2026-12-01T07:12:11.509Z"
   },
   "clam-wsi-feature-extraction": {
     "archived": false,
@@ -437,11 +437,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 26,
+    "openIssues": 25,
     "stars": 0,
-    "updated": "2026-11-27T22:56:40Z",
+    "updated": "2026-11-30T15:27:13Z",
     "repo": "backblaze-b2-samples/clam-wsi-feature-extraction",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "claude-skill-b2": {
     "archived": false,
@@ -461,11 +461,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 27,
     "stars": 0,
-    "updated": "2026-11-27T22:56:45Z",
+    "updated": "2026-11-30T15:29:23Z",
     "repo": "backblaze-b2-samples/clay-geospatial-embeddings",
-    "fetchedAt": "2026-11-28T07:04:52.312Z"
+    "fetchedAt": "2026-12-01T07:12:11.466Z"
   },
   "cline-b2-backup": {
     "archived": false,
@@ -485,11 +485,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T22:56:51Z",
+    "updated": "2026-11-30T15:27:26Z",
     "repo": "backblaze-b2-samples/clip-nsfw-image-moderation",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "clip-video-scene-search": {
     "archived": false,
@@ -497,11 +497,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 24,
+    "openIssues": 23,
     "stars": 1,
-    "updated": "2026-11-27T22:56:57Z",
+    "updated": "2026-11-30T15:27:20Z",
     "repo": "backblaze-b2-samples/clip-video-scene-search",
-    "fetchedAt": "2026-11-28T07:04:52.108Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "clip-visual-product-search": {
     "archived": false,
@@ -509,11 +509,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 3,
-    "updated": "2026-11-27T22:57:03Z",
+    "updated": "2026-11-30T15:27:04Z",
     "repo": "backblaze-b2-samples/clip-visual-product-search",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "colmap-gaussian-splatting-pipeline": {
     "archived": false,
@@ -521,11 +521,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 24,
     "stars": 0,
-    "updated": "2026-11-27T22:57:07Z",
+    "updated": "2026-11-30T15:27:12Z",
     "repo": "backblaze-b2-samples/colmap-gaussian-splatting-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "colmap-photogrammetry-archive": {
     "archived": false,
@@ -533,11 +533,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 24,
     "stars": 0,
-    "updated": "2026-11-27T22:57:12Z",
+    "updated": "2026-11-30T15:27:26Z",
     "repo": "backblaze-b2-samples/colmap-photogrammetry-archive",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.182Z"
   },
   "colpali-pdf-search": {
     "archived": false,
@@ -545,11 +545,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T22:57:18Z",
+    "updated": "2026-11-30T15:27:19Z",
     "repo": "backblaze-b2-samples/colpali-pdf-search",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "comfyui-cloud-storage": {
     "archived": false,
@@ -590,14 +590,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4087,
+    "forks": 4090,
     "lang": "Python",
     "license": "MIT",
     "openIssues": 605,
-    "stars": 17226,
-    "updated": "2026-11-30T06:49:19Z",
+    "stars": 17237,
+    "updated": "2026-11-30T21:15:19Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-11-30T07:08:13.770Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "data-encryption": {
     "archived": false,
@@ -617,11 +617,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 27,
     "stars": 0,
-    "updated": "2026-11-27T22:57:28Z",
+    "updated": "2026-11-30T15:29:07Z",
     "repo": "backblaze-b2-samples/data-juicer-multimodal-curation",
-    "fetchedAt": "2026-11-28T07:04:52.341Z"
+    "fetchedAt": "2026-12-01T07:12:11.344Z"
   },
   "datacomp-image-text-filtering": {
     "archived": false,
@@ -629,11 +629,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 28,
+    "openIssues": 27,
     "stars": 0,
-    "updated": "2026-11-27T22:57:35Z",
+    "updated": "2026-11-30T15:27:27Z",
     "repo": "backblaze-b2-samples/datacomp-image-text-filtering",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.116Z"
   },
   "ddcolor-photo-colorization": {
     "archived": false,
@@ -641,11 +641,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 14,
+    "openIssues": 17,
     "stars": 0,
-    "updated": "2026-11-27T22:57:41Z",
+    "updated": "2026-11-30T15:28:24Z",
     "repo": "backblaze-b2-samples/ddcolor-photo-colorization",
-    "fetchedAt": "2026-11-28T07:04:52.461Z"
+    "fetchedAt": "2026-12-01T07:12:11.547Z"
   },
   "deep-research-agent-app": {
     "archived": false,
@@ -665,11 +665,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T22:57:46Z",
+    "updated": "2026-11-30T15:27:12Z",
     "repo": "backblaze-b2-samples/deepfilternet-batch-speech-enhancement",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "dejavu-audio-dedup": {
     "archived": false,
@@ -677,11 +677,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T22:57:51Z",
+    "updated": "2026-11-30T15:27:19Z",
     "repo": "backblaze-b2-samples/dejavu-audio-dedup",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "demucs-stem-archive": {
     "archived": false,
@@ -691,9 +691,9 @@
     "license": "MIT",
     "openIssues": 11,
     "stars": 1,
-    "updated": "2026-11-27T22:57:56Z",
+    "updated": "2026-11-30T15:28:45Z",
     "repo": "backblaze-b2-samples/demucs-stem-archive",
-    "fetchedAt": "2026-11-28T07:04:52.133Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "deoldify-archive-colorizer": {
     "archived": false,
@@ -701,11 +701,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 9,
+    "openIssues": 8,
     "stars": 0,
-    "updated": "2026-11-27T22:58:02Z",
+    "updated": "2026-11-30T15:27:41Z",
     "repo": "backblaze-b2-samples/deoldify-archive-colorizer",
-    "fetchedAt": "2026-11-28T07:04:52.122Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "depth-anything-v2-dataset": {
     "archived": false,
@@ -713,11 +713,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 8,
+    "openIssues": 7,
     "stars": 1,
-    "updated": "2026-11-27T22:58:08Z",
+    "updated": "2026-11-30T15:28:51Z",
     "repo": "backblaze-b2-samples/depth-anything-v2-dataset",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "diffusers-multi-tenant-lora-serving": {
     "archived": false,
@@ -725,11 +725,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T22:58:14Z",
+    "updated": "2026-11-30T15:27:26Z",
     "repo": "backblaze-b2-samples/diffusers-multi-tenant-lora-serving",
-    "fetchedAt": "2026-11-28T07:04:52.446Z"
+    "fetchedAt": "2026-12-01T07:12:11.520Z"
   },
   "docling-rag-ingestion": {
     "archived": false,
@@ -737,11 +737,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 20,
+    "openIssues": 19,
     "stars": 5,
-    "updated": "2026-11-27T22:58:19Z",
+    "updated": "2026-11-30T15:28:04Z",
     "repo": "backblaze-b2-samples/docling-rag-ingestion",
-    "fetchedAt": "2026-11-28T07:04:52.112Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "docs-to-podcast": {
     "archived": false,
@@ -773,11 +773,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 22,
+    "openIssues": 21,
     "stars": 0,
-    "updated": "2026-11-27T22:58:31Z",
+    "updated": "2026-11-30T15:27:34Z",
     "repo": "backblaze-b2-samples/dspy-compiled-program-versioning",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "duckdb-query-in-place": {
     "archived": false,
@@ -833,11 +833,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T22:58:36Z",
+    "updated": "2026-11-30T15:27:27Z",
     "repo": "backblaze-b2-samples/fastdup-dataset-cleaning",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "ffmpeg-hls-vod-transcoder": {
     "archived": false,
@@ -845,11 +845,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 24,
+    "openIssues": 23,
     "stars": 0,
-    "updated": "2026-11-27T22:58:42Z",
+    "updated": "2026-11-30T15:28:38Z",
     "repo": "backblaze-b2-samples/ffmpeg-hls-vod-transcoder",
-    "fetchedAt": "2026-11-28T07:04:52.108Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "firewatch-agent": {
     "archived": false,
@@ -863,17 +863,29 @@
     "repo": "backblaze-b2-samples/firewatch-agent",
     "fetchedAt": "2026-09-03T07:08:25.377Z"
   },
+  "flux-generated-image-storage": {
+    "archived": false,
+    "description": "Store FLUX.1 [schnell] images in Backblaze B2 through the S3-compatible API. Each user gets a JSONL manifest, older outputs move to an archive prefix, images are served by short-lived presigned links, and a user's images can be erased on request with an audit record. Built with FastAPI, Diffusers and Next.js.",
+    "forks": 0,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "openIssues": 12,
+    "stars": 0,
+    "updated": "2026-12-01T04:12:42Z",
+    "repo": "backblaze-b2-samples/flux-generated-image-storage",
+    "fetchedAt": "2026-12-01T07:12:11.535Z"
+  },
   "frigate-nvr-archive": {
     "archived": false,
     "description": "Archive, search, and play back Frigate NVR surveillance footage on Backblaze B2. Ships Frigate's recordings, event clips, snapshots, and a searchable object-detection index to B2 (S3-compatible), then searches the timeline and streams clips via presigned URLs. No database. Sample app.",
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 18,
+    "openIssues": 17,
     "stars": 0,
-    "updated": "2026-11-27T22:58:51Z",
+    "updated": "2026-11-30T15:27:43Z",
     "repo": "backblaze-b2-samples/frigate-nvr-archive",
-    "fetchedAt": "2026-11-28T07:04:52.133Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "genblaze": {
     "archived": false,
@@ -881,11 +893,11 @@
     "forks": 33,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 33,
+    "openIssues": 34,
     "stars": 545,
-    "updated": "2026-11-26T05:43:49Z",
+    "updated": "2026-11-30T14:49:58Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-11-30T07:08:13.770Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1025,11 +1037,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 17,
+    "openIssues": 21,
     "stars": 0,
-    "updated": "2026-11-27T22:59:06Z",
+    "updated": "2026-11-30T15:29:10Z",
     "repo": "backblaze-b2-samples/ifcopenshell-bim-archive",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.381Z"
   },
   "image-generation-prompt-flow": {
     "archived": false,
@@ -1049,11 +1061,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 27,
+    "openIssues": 28,
     "stars": 0,
-    "updated": "2026-11-27T22:59:11Z",
+    "updated": "2026-11-30T15:27:34Z",
     "repo": "backblaze-b2-samples/image-to-3d-asset-library",
-    "fetchedAt": "2026-11-28T07:04:52.108Z"
+    "fetchedAt": "2026-12-01T07:12:11.140Z"
   },
   "img2dataset-webdataset-object-storage": {
     "archived": false,
@@ -1061,11 +1073,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 25,
+    "openIssues": 24,
     "stars": 0,
-    "updated": "2026-11-27T22:59:21Z",
+    "updated": "2026-11-30T15:27:58Z",
     "repo": "backblaze-b2-samples/img2dataset-webdataset-object-storage",
-    "fetchedAt": "2026-11-28T07:04:52.108Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "immich-object-storage-backend": {
     "archived": false,
@@ -1073,11 +1085,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 29,
+    "openIssues": 28,
     "stars": 1,
-    "updated": "2026-11-27T22:59:26Z",
+    "updated": "2026-11-30T15:27:58Z",
     "repo": "backblaze-b2-samples/immich-object-storage-backend",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.131Z"
   },
   "jupyter-b2": {
     "archived": false,
@@ -1109,11 +1121,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 28,
+    "openIssues": 32,
     "stars": 0,
-    "updated": "2026-11-27T22:59:35Z",
+    "updated": "2026-11-30T15:29:07Z",
     "repo": "backblaze-b2-samples/kiss-icp-lidar-archive",
-    "fetchedAt": "2026-11-28T07:04:52.385Z"
+    "fetchedAt": "2026-12-01T07:12:11.429Z"
   },
   "label-studio-prelabeling-dataset-versioning": {
     "archived": false,
@@ -1121,11 +1133,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T22:59:40Z",
+    "updated": "2026-11-30T15:27:42Z",
     "repo": "backblaze-b2-samples/label-studio-prelabeling-dataset-versioning",
-    "fetchedAt": "2026-11-28T07:04:52.601Z"
+    "fetchedAt": "2026-12-01T07:12:11.619Z"
   },
   "lama-batch-inpainting": {
     "archived": false,
@@ -1133,11 +1145,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T22:59:45Z",
+    "updated": "2026-11-30T15:27:56Z",
     "repo": "backblaze-b2-samples/lama-batch-inpainting",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "lance-multimodal-search": {
     "archived": false,
@@ -1157,11 +1169,23 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 12,
     "stars": 0,
-    "updated": "2026-11-27T22:59:50Z",
+    "updated": "2026-11-30T15:27:48Z",
     "repo": "backblaze-b2-samples/lerobot-b2-streaming",
-    "fetchedAt": "2026-11-28T07:04:52.124Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
+  },
+  "litdata-small-file-packing": {
+    "archived": false,
+    "description": "Pack millions of small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2 (S3-compatible API), then stream shuffled batches into PyTorch training on CUDA, MPS or CPU. FastAPI and Next.js sample app with random item access and a benchmark of packed reads against one request per file.",
+    "forks": 0,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "openIssues": 14,
+    "stars": 0,
+    "updated": "2026-12-01T04:12:26Z",
+    "repo": "backblaze-b2-samples/litdata-small-file-packing",
+    "fetchedAt": "2026-12-01T07:12:11.486Z"
   },
   "livekit-voice-agent-recording-retention": {
     "archived": false,
@@ -1169,11 +1193,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 12,
     "stars": 0,
-    "updated": "2026-11-27T22:59:55Z",
+    "updated": "2026-11-30T15:27:40Z",
     "repo": "backblaze-b2-samples/livekit-voice-agent-recording-retention",
-    "fetchedAt": "2026-11-28T07:04:52.589Z"
+    "fetchedAt": "2026-12-01T07:12:11.565Z"
   },
   "lora-training-studio": {
     "archived": false,
@@ -1195,21 +1219,21 @@
     "license": "MIT",
     "openIssues": 0,
     "stars": 3,
-    "updated": "2026-11-13T12:56:17Z",
+    "updated": "2026-11-30T20:03:39Z",
     "repo": "backblaze-labs/macos-meeting-notes",
-    "fetchedAt": "2026-11-14T07:04:53.957Z"
+    "fetchedAt": "2026-12-01T07:12:11.239Z"
   },
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6682,
+    "forks": 6684,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2300,
-    "stars": 29022,
-    "updated": "2026-11-30T07:06:45Z",
+    "openIssues": 2299,
+    "stars": 29039,
+    "updated": "2026-12-01T07:10:26Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-11-30T07:08:13.770Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1217,11 +1241,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 8,
+    "openIssues": 15,
     "stars": 0,
-    "updated": "2026-11-27T23:00:00Z",
+    "updated": "2026-11-30T15:28:58Z",
     "repo": "backblaze-b2-samples/mmaction2-action-dataset-builder",
-    "fetchedAt": "2026-11-28T07:04:52.124Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "mmdetection3d-lidar-dataset": {
     "archived": false,
@@ -1229,11 +1253,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 26,
+    "openIssues": 25,
     "stars": 0,
-    "updated": "2026-11-27T23:00:04Z",
+    "updated": "2026-11-30T15:27:54Z",
     "repo": "backblaze-b2-samples/mmdetection3d-lidar-dataset",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.262Z"
   },
   "mmpose-video-keypoint-extraction": {
     "archived": false,
@@ -1241,11 +1265,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 26,
+    "openIssues": 25,
     "stars": 0,
-    "updated": "2026-11-27T23:00:10Z",
+    "updated": "2026-11-30T15:27:50Z",
     "repo": "backblaze-b2-samples/mmpose-video-keypoint-extraction",
-    "fetchedAt": "2026-11-28T07:04:52.252Z"
+    "fetchedAt": "2026-12-01T07:12:11.407Z"
   },
   "monai-dicom-segmentation": {
     "archived": false,
@@ -1253,11 +1277,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 23,
+    "openIssues": 22,
     "stars": 0,
-    "updated": "2026-11-27T23:00:15Z",
+    "updated": "2026-11-30T15:27:49Z",
     "repo": "backblaze-b2-samples/monai-dicom-segmentation",
-    "fetchedAt": "2026-11-28T07:04:52.106Z"
+    "fetchedAt": "2026-12-01T07:12:11.046Z"
   },
   "mujoco-rollout-dataset": {
     "archived": false,
@@ -1265,11 +1289,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 18,
+    "openIssues": 17,
     "stars": 0,
-    "updated": "2026-11-27T23:00:21Z",
+    "updated": "2026-11-30T15:27:51Z",
     "repo": "backblaze-b2-samples/mujoco-rollout-dataset",
-    "fetchedAt": "2026-11-28T07:04:52.398Z"
+    "fetchedAt": "2026-12-01T07:12:11.428Z"
   },
   "music-tagging-search": {
     "archived": false,
@@ -1289,11 +1313,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 20,
+    "openIssues": 19,
     "stars": 0,
-    "updated": "2026-11-27T23:00:26Z",
+    "updated": "2026-11-30T15:28:24Z",
     "repo": "backblaze-b2-samples/nemo-curator-training-data",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "nemotron-genblaze-b2": {
     "archived": false,
@@ -1313,11 +1337,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 27,
+    "openIssues": 29,
     "stars": 0,
-    "updated": "2026-11-27T23:00:32Z",
+    "updated": "2026-11-30T15:29:51Z",
     "repo": "backblaze-b2-samples/nextflow-genomics-object-storage",
-    "fetchedAt": "2026-11-28T07:04:52.356Z"
+    "fetchedAt": "2026-12-01T07:12:11.373Z"
   },
   "nnunet-3d-medical-image-segmentation": {
     "archived": false,
@@ -1325,11 +1349,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 26,
+    "openIssues": 27,
     "stars": 0,
-    "updated": "2026-11-27T23:00:37Z",
+    "updated": "2026-11-30T15:28:24Z",
     "repo": "backblaze-b2-samples/nnunet-3d-medical-image-segmentation",
-    "fetchedAt": "2026-11-28T07:04:52.194Z"
+    "fetchedAt": "2026-12-01T07:12:11.262Z"
   },
   "nudenet-video-moderation": {
     "archived": false,
@@ -1337,11 +1361,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 20,
+    "openIssues": 19,
     "stars": 0,
-    "updated": "2026-11-27T23:00:42Z",
+    "updated": "2026-11-30T15:27:56Z",
     "repo": "backblaze-b2-samples/nudenet-video-moderation",
-    "fetchedAt": "2026-11-28T07:04:52.122Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "nuscenes-sensor-data-lake": {
     "archived": false,
@@ -1349,11 +1373,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 23,
+    "openIssues": 22,
     "stars": 0,
-    "updated": "2026-11-27T23:00:47Z",
+    "updated": "2026-11-30T15:28:02Z",
     "repo": "backblaze-b2-samples/nuscenes-sensor-data-lake",
-    "fetchedAt": "2026-11-28T07:04:52.106Z"
+    "fetchedAt": "2026-12-01T07:12:11.092Z"
   },
   "open3d-point-cloud-pipeline": {
     "archived": false,
@@ -1361,11 +1385,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 22,
+    "openIssues": 21,
     "stars": 1,
-    "updated": "2026-11-27T23:00:52Z",
+    "updated": "2026-11-30T15:28:38Z",
     "repo": "backblaze-b2-samples/open3d-point-cloud-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "openclaw-b2-sync-backup": {
     "archived": false,
@@ -1385,11 +1409,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 28,
+    "openIssues": 30,
     "stars": 0,
-    "updated": "2026-11-27T23:00:57Z",
+    "updated": "2026-11-30T15:29:38Z",
     "repo": "backblaze-b2-samples/openclip-batch-embeddings",
-    "fetchedAt": "2026-11-28T07:04:52.346Z"
+    "fetchedAt": "2026-12-01T07:12:11.495Z"
   },
   "opendronemap-photogrammetry-pipeline": {
     "archived": false,
@@ -1397,11 +1421,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 28,
+    "openIssues": 30,
     "stars": 1,
-    "updated": "2026-11-27T23:01:02Z",
+    "updated": "2026-11-30T15:29:22Z",
     "repo": "backblaze-b2-samples/opendronemap-photogrammetry-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.153Z"
+    "fetchedAt": "2026-12-01T07:12:11.243Z"
   },
   "openhands-b2-backup": {
     "archived": false,
@@ -1433,11 +1457,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 22,
+    "openIssues": 21,
     "stars": 0,
-    "updated": "2026-11-27T23:01:07Z",
+    "updated": "2026-11-30T15:28:00Z",
     "repo": "backblaze-b2-samples/panns-audioset-tagging",
-    "fetchedAt": "2026-11-28T07:04:52.153Z"
+    "fetchedAt": "2026-12-01T07:12:11.167Z"
   },
   "personal-video-ai-search": {
     "archived": false,
@@ -1471,9 +1495,9 @@
     "license": "MIT",
     "openIssues": 16,
     "stars": 0,
-    "updated": "2026-11-27T23:01:12Z",
+    "updated": "2026-11-30T15:28:13Z",
     "repo": "backblaze-b2-samples/prompt-showdown",
-    "fetchedAt": "2026-11-28T07:04:52.130Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "qdrant-multitenant-rag-tiering": {
     "archived": false,
@@ -1481,11 +1505,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 12,
+    "openIssues": 11,
     "stars": 0,
-    "updated": "2026-11-27T23:01:17Z",
+    "updated": "2026-11-30T15:28:13Z",
     "repo": "backblaze-b2-samples/qdrant-multitenant-rag-tiering",
-    "fetchedAt": "2026-11-28T07:04:52.590Z"
+    "fetchedAt": "2026-12-01T07:12:11.508Z"
   },
   "qwen-video-chapters": {
     "archived": false,
@@ -1495,9 +1519,9 @@
     "license": "MIT",
     "openIssues": 17,
     "stars": 0,
-    "updated": "2026-11-27T23:01:23Z",
+    "updated": "2026-11-30T15:28:08Z",
     "repo": "backblaze-b2-samples/qwen-video-chapters",
-    "fetchedAt": "2026-11-28T07:04:52.124Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "rembg-product-background-removal": {
     "archived": false,
@@ -1505,11 +1529,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T23:01:29Z",
+    "updated": "2026-11-30T15:28:15Z",
     "repo": "backblaze-b2-samples/rembg-product-background-removal",
-    "fetchedAt": "2026-11-28T07:04:52.120Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "remotion-promo-video-pipeline": {
     "archived": false,
@@ -1517,11 +1541,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 0,
-    "updated": "2026-11-27T23:01:35Z",
+    "updated": "2026-11-30T15:28:05Z",
     "repo": "backblaze-b2-samples/remotion-promo-video-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "rife-frame-interpolation-pipeline": {
     "archived": false,
@@ -1531,9 +1555,9 @@
     "license": "MIT",
     "openIssues": 16,
     "stars": 2,
-    "updated": "2026-11-27T23:01:40Z",
+    "updated": "2026-11-30T15:28:09Z",
     "repo": "backblaze-b2-samples/rife-frame-interpolation-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.124Z"
+    "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
   "roboflow-inference-frame-archive": {
     "archived": false,
@@ -1541,11 +1565,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 29,
+    "openIssues": 32,
     "stars": 0,
-    "updated": "2026-11-27T23:01:45Z",
+    "updated": "2026-11-30T15:30:18Z",
     "repo": "backblaze-b2-samples/roboflow-inference-frame-archive",
-    "fetchedAt": "2026-11-28T07:04:52.350Z"
+    "fetchedAt": "2026-12-01T07:12:11.583Z"
   },
   "rosbag2-cloud-offload": {
     "archived": false,
@@ -1553,11 +1577,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 16,
+    "openIssues": 17,
     "stars": 0,
-    "updated": "2026-11-27T23:01:50Z",
+    "updated": "2026-11-30T15:29:14Z",
     "repo": "backblaze-b2-samples/rosbag2-cloud-offload",
-    "fetchedAt": "2026-11-28T07:04:52.534Z"
+    "fetchedAt": "2026-12-01T07:12:11.521Z"
   },
   "sam2-mask-dataset-builder": {
     "archived": false,
@@ -1577,11 +1601,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T23:02:05Z",
+    "updated": "2026-11-30T15:27:38Z",
     "repo": "backblaze-b2-samples/speechbrain-call-center-analytics",
-    "fetchedAt": "2026-11-28T07:04:52.116Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "supervision-sports-highlights": {
     "archived": false,
@@ -1601,11 +1625,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 23,
+    "openIssues": 22,
     "stars": 1,
-    "updated": "2026-11-27T23:02:15Z",
+    "updated": "2026-11-30T15:28:47Z",
     "repo": "backblaze-b2-samples/titiler-cog-map-tiles",
-    "fetchedAt": "2026-11-28T07:04:52.152Z"
+    "fetchedAt": "2026-12-01T07:12:11.140Z"
   },
   "totalsegmentator-batch-pipeline": {
     "archived": false,
@@ -1613,11 +1637,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 20,
+    "openIssues": 19,
     "stars": 0,
-    "updated": "2026-11-27T23:02:20Z",
+    "updated": "2026-11-30T15:28:16Z",
     "repo": "backblaze-b2-samples/totalsegmentator-batch-pipeline",
-    "fetchedAt": "2026-11-28T07:04:52.507Z"
+    "fetchedAt": "2026-12-01T07:12:11.424Z"
   },
   "transformerjs-background-removal": {
     "archived": false,
@@ -1649,11 +1673,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 23,
+    "openIssues": 22,
     "stars": 0,
-    "updated": "2026-11-27T23:02:25Z",
+    "updated": "2026-11-30T15:28:22Z",
     "repo": "backblaze-b2-samples/unsloth-lora-checkpoint-versioning",
-    "fetchedAt": "2026-11-28T07:04:52.111Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "vibe-coding-starter-kit": {
     "archived": false,
@@ -1661,11 +1685,11 @@
     "forks": 5,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 17,
-    "updated": "2026-11-29T14:01:27Z",
+    "updated": "2026-11-30T15:28:23Z",
     "repo": "backblaze-b2-samples/vibe-coding-starter-kit",
-    "fetchedAt": "2026-11-30T07:08:13.762Z"
+    "fetchedAt": "2026-12-01T07:12:11.010Z"
   },
   "video-semantic-search": {
     "archived": false,
@@ -1697,23 +1721,23 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 1,
-    "updated": "2026-11-27T23:02:44Z",
+    "updated": "2026-11-30T15:28:28Z",
     "repo": "backblaze-b2-samples/videohash-deduplication",
-    "fetchedAt": "2026-11-28T07:04:52.122Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "vllm-object-storage-model-serving": {
     "archived": false,
     "description": "Serve pinned LLM revisions with vLLM straight from Backblaze B2: publish Hugging Face models at an exact commit with a SHA-256 manifest, stream the weights over the S3 API with Run:ai Model Streamer, and switch revisions by changing the prefix. FastAPI and Next.js sample app.",
     "forks": 0,
-    "lang": null,
+    "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 10,
+    "openIssues": 11,
     "stars": 0,
-    "updated": "2026-11-28T19:39:48Z",
+    "updated": "2026-12-01T04:12:13Z",
     "repo": "backblaze-b2-samples/vllm-object-storage-model-serving",
-    "fetchedAt": "2026-11-29T07:05:00.209Z"
+    "fetchedAt": "2026-12-01T07:12:11.552Z"
   },
   "voice-ai-reference-architectures": {
     "archived": false,
@@ -1745,11 +1769,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T23:02:48Z",
+    "updated": "2026-11-30T21:42:22Z",
     "repo": "backblaze-b2-samples/wan-video-generation-archive",
-    "fetchedAt": "2026-11-28T07:04:52.593Z"
+    "fetchedAt": "2026-12-01T07:12:11.617Z"
   },
   "webdataset-streaming-pytorch-training": {
     "archived": false,
@@ -1757,11 +1781,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 22,
+    "openIssues": 21,
     "stars": 0,
-    "updated": "2026-11-27T23:02:54Z",
+    "updated": "2026-11-30T15:28:30Z",
     "repo": "backblaze-b2-samples/webdataset-streaming-pytorch-training",
-    "fetchedAt": "2026-11-28T07:04:52.108Z"
+    "fetchedAt": "2026-12-01T07:12:11.011Z"
   },
   "whisper-dataset-builder": {
     "archived": false,
@@ -1817,11 +1841,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 22,
+    "openIssues": 21,
     "stars": 1,
-    "updated": "2026-11-27T23:02:58Z",
+    "updated": "2026-11-30T15:28:30Z",
     "repo": "backblaze-b2-samples/yolo-drone-footage-detection",
-    "fetchedAt": "2026-11-28T07:04:52.097Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "yolo11-batch-detection-pipeline": {
     "archived": false,
@@ -1841,11 +1865,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-11-27T23:03:04Z",
+    "updated": "2026-11-30T15:28:39Z",
     "repo": "backblaze-b2-samples/yt-dlp-vod-archiver",
-    "fetchedAt": "2026-11-28T07:04:52.122Z"
+    "fetchedAt": "2026-12-01T07:12:10.982Z"
   },
   "zeroshot-image-classifier": {
     "archived": false,
