@@ -6641,6 +6641,111 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "hf-model-mirror",
+      "title": "HF Model Mirror",
+      "tagline": "Serve pinned Hugging Face model revisions from B2 via HF_ENDPOINT.",
+      "description": "A Go service and CLI that mirrors pinned Hugging Face model revisions into Backblaze B2 with the Blazer SDK, then serves them read-only on the Hub endpoints that huggingface_hub, Transformers and vLLM download through HF_ENDPOINT, with a SHA-256 manifest for every revision.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["go"],
+      "url": "https://github.com/backblaze-b2-samples/b2-hf-model-mirror",
+      "tags": [
+        "huggingface",
+        "model-mirror",
+        "hf-endpoint",
+        "huggingface-hub",
+        "model-serving",
+        "golang",
+        "backblaze-b2"
+      ],
+      "repo": "backblaze-b2-samples/b2-hf-model-mirror",
+      "detail": {
+        "metaDescription": "Mirror pinned Hugging Face model revisions into Backblaze B2 and serve them read-only through HF_ENDPOINT to huggingface_hub, Transformers and vLLM. Go and Blazer.",
+        "audience": "Model builders and inference teams who download models with huggingface_hub, Transformers or vLLM and want every deployment to get the same pinned revision from a bucket they control, without changing client code beyond one environment variable.",
+        "license": {
+          "name": "MIT",
+          "url": "https://github.com/backblaze-b2-samples/b2-hf-model-mirror/blob/main/LICENSE"
+        },
+        "techStack": [
+          {
+            "name": "Go 1.26",
+            "role": "Single service and CLI with mirror, serve, manifest and cleanup commands"
+          },
+          {
+            "name": "Blazer (Backblaze B2 Go SDK)",
+            "role": "Every B2 operation: uploads, ranged reads, attribute checks, listing and cleanup"
+          },
+          {
+            "name": "huggingface_hub",
+            "role": "Pinned client used to download through HF_ENDPOINT and to check the Hub revision"
+          },
+          {
+            "name": "Transformers and PyTorch (CPU)",
+            "role": "Load the downloaded model and run a forward pass in the end-to-end check"
+          },
+          {
+            "name": "Backblaze B2",
+            "role": "Stores each mirrored revision's files and its SHA-256 manifest"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/hf-model-mirror-1.webp",
+            "width": 1600,
+            "height": 675,
+            "alt": "Terminal output of make demo showing real huggingface_hub and Transformers clients downloading through the mirror and every file checked against the Hub revision",
+            "caption": "Part of the make demo output: the clients download through HF_ENDPOINT, each file is compared with the pinned Hub revision, and the second download is served by ranged B2 reads."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/hf-model-mirror.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Mirror a pinned revision once",
+            "description": "Streams each file of a model commit from the Hub straight into B2 with Blazer, checks its SHA-256 and git object id against what the Hub lists, and writes a manifest.json last, so an interrupted run is never served."
+          },
+          {
+            "title": "Hub endpoints for existing clients",
+            "description": "Answers the revision, tree and resolve endpoints that a plain snapshot_download needs, with the Hub's ETag and commit headers, so huggingface_hub, Transformers and vLLM only need HF_ENDPOINT pointed at the service."
+          },
+          {
+            "title": "Only mirrored commits are served",
+            "description": "Branch names, tags and revisions that were never mirrored get a clear not-found response, so a deployment cannot drift to a newer upstream revision."
+          },
+          {
+            "title": "Ranged reads from B2",
+            "description": "Honors Range requests with Blazer range readers, so resumed downloads and block readers fetch only the bytes they ask for."
+          },
+          {
+            "title": "Read-only by design",
+            "description": "Serves model repositories only. Writes get 405, path traversal gets 400, and the service has no upload or push endpoint."
+          },
+          {
+            "title": "Checked against the Hub and cleaned up",
+            "description": "make demo and make test download with the real clients, compare every file with the Hub revision, read every object back from B2, and delete only the keys the run wrote."
+          }
+        ],
+        "useWhen": [
+          "Inference or training jobs must get the same model bytes every time: pin a commit once and serve it from your bucket.",
+          "Private networks or clusters should download models from B2 rather than the public Hub, with only HF_ENDPOINT changed in the client.",
+          "You want an auditable record of what was deployed: the manifest lists every file's SHA-256."
+        ],
+        "avoidWhen": [
+          "vLLM can read weights straight from B2 and you control its launch: vllm-object-storage-model-serving (https://github.com/backblaze-b2-samples/vllm-object-storage-model-serving) streams them over the S3 API with no mirror service.",
+          "You want to share a Hugging Face cache across machines rather than serve the Hub API: hf-cache-sync (https://github.com/backblaze-labs/hf-cache-sync) fits that better.",
+          "You need datasets, Spaces, uploads, gated or private upstream models, authentication or full Hub API compatibility: these are out of scope, and the service has no authentication of its own.",
+          "You want a mirror that follows the latest upstream revision: it only serves commits you mirrored, by design."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Open an issue on the GitHub repository; there is no SLA."
+        }
+      }
     }
   ]
 }
