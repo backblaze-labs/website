@@ -269,11 +269,11 @@
     "forks": 72,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 4,
+    "openIssues": 5,
     "stars": 15,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-02T07:11:27.834Z"
+    "fetchedAt": "2026-12-03T07:12:33.375Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -338,14 +338,14 @@
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 75,
+    "forks": 76,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 4,
-    "stars": 47,
+    "openIssues": 5,
+    "stars": 48,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-02T07:11:27.834Z"
+    "fetchedAt": "2026-12-03T07:12:33.375Z"
   },
   "b2-action": {
     "archived": false,
@@ -367,9 +367,9 @@
     "license": "MIT",
     "openIssues": 59,
     "stars": 50,
-    "updated": "2026-12-01T22:31:28Z",
+    "updated": "2026-12-02T17:47:26Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-12-02T07:11:28.066Z"
+    "fetchedAt": "2026-12-03T07:12:33.378Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -590,14 +590,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4088,
+    "forks": 4087,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 606,
-    "stars": 17243,
-    "updated": "2026-12-01T20:06:41Z",
+    "openIssues": 605,
+    "stars": 17251,
+    "updated": "2026-12-03T06:08:25Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-02T07:11:27.834Z"
+    "fetchedAt": "2026-12-03T07:12:33.375Z"
   },
   "data-encryption": {
     "archived": false,
@@ -893,11 +893,11 @@
     "forks": 33,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 38,
-    "stars": 545,
-    "updated": "2026-12-01T20:53:21Z",
+    "openIssues": 39,
+    "stars": 546,
+    "updated": "2026-12-03T05:45:33Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-12-02T07:11:27.834Z"
+    "fetchedAt": "2026-12-03T07:12:33.375Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1006,6 +1006,18 @@
     "updated": "2026-11-13T20:04:40Z",
     "repo": "backblaze-labs/hf-cache-sync",
     "fetchedAt": "2026-11-14T07:04:53.687Z"
+  },
+  "hf-model-mirror": {
+    "archived": false,
+    "description": "Private Hugging Face model mirror on Backblaze B2: mirror pinned model revisions once, then download with huggingface_hub, Transformers or vLLM through HF_ENDPOINT. Go service using the Blazer SDK, with SHA-256 manifests and Range support.",
+    "forks": 0,
+    "lang": "Go",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-01T23:45:20Z",
+    "repo": "backblaze-b2-samples/b2-hf-model-mirror",
+    "fetchedAt": "2026-12-03T07:12:33.887Z"
   },
   "iceberg-feature-store": {
     "archived": false,
@@ -1226,14 +1238,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6688,
+    "forks": 6692,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2316,
-    "stars": 29050,
-    "updated": "2026-12-02T03:49:10Z",
+    "openIssues": 2310,
+    "stars": 29058,
+    "updated": "2026-12-03T07:11:36Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-02T07:11:27.834Z"
+    "fetchedAt": "2026-12-03T07:12:33.375Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1735,9 +1747,9 @@
     "license": "MIT",
     "openIssues": 12,
     "stars": 0,
-    "updated": "2026-12-01T22:44:37Z",
+    "updated": "2026-12-02T15:40:42Z",
     "repo": "backblaze-b2-samples/vllm-object-storage-model-serving",
-    "fetchedAt": "2026-12-02T07:11:28.280Z"
+    "fetchedAt": "2026-12-03T07:12:33.827Z"
   },
   "voice-ai-reference-architectures": {
     "archived": false,
@@ -1769,11 +1781,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 12,
     "stars": 0,
-    "updated": "2026-12-01T23:10:31Z",
+    "updated": "2026-12-02T10:56:38Z",
     "repo": "backblaze-b2-samples/wan-video-generation-archive",
-    "fetchedAt": "2026-12-02T07:11:28.229Z"
+    "fetchedAt": "2026-12-03T07:12:33.796Z"
   },
   "webdataset-streaming-pytorch-training": {
     "archived": false,
