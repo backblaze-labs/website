@@ -210,10 +210,10 @@
     "lang": "Python",
     "license": "Apache-2.0",
     "openIssues": 6,
-    "stars": 1,
+    "stars": 2,
     "updated": "2026-11-30T20:37:08Z",
     "repo": "backblaze-b2-samples/aistore-b2-gr00t-robotics-training",
-    "fetchedAt": "2026-12-01T07:12:11.562Z"
+    "fetchedAt": "2026-12-05T07:04:52.479Z"
   },
   "albumentations-dataset-augmentation": {
     "archived": false,
@@ -266,38 +266,38 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 74,
+    "forks": 76,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 6,
+    "openIssues": 7,
     "stars": 15,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.315Z"
   },
   "awesome-audio-generation": {
     "archived": false,
     "description": "A curated list of AI audio generation APIs, SDKs, and tools including text-to-speech, speech synthesis, music generation, voice cloning, sound design, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building audio applications.",
-    "forks": 15,
+    "forks": 16,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 2,
+    "openIssues": 3,
     "stars": 14,
     "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.297Z"
   },
   "awesome-image-generation": {
     "archived": false,
     "description": "A curated list of AI image generation APIs, SDKs, and tools including text-to-image, image editing, diffusion models, generative art systems, and multimodal AI platforms. Covers commercial services, open source models with APIs, and scalable infrastructure for developers building visual applications.",
-    "forks": 29,
+    "forks": 30,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 4,
+    "openIssues": 5,
     "stars": 10,
     "updated": "2026-12-01T03:41:58Z",
     "repo": "backblaze-labs/awesome-image-generation",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.315Z"
   },
   "awesome-ml-data-pipelines": {
     "archived": false,
@@ -341,11 +341,11 @@
     "forks": 76,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 5,
+    "openIssues": 6,
     "stars": 47,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.315Z"
   },
   "b2-action": {
     "archived": false,
@@ -593,11 +593,11 @@
     "forks": 4088,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 609,
-    "stars": 17255,
-    "updated": "2026-12-04T07:04:35Z",
+    "openIssues": 605,
+    "stars": 17259,
+    "updated": "2026-12-04T17:43:51Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.315Z"
   },
   "data-encryption": {
     "archived": false,
@@ -1238,14 +1238,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6698,
+    "forks": 6706,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2303,
-    "stars": 29076,
-    "updated": "2026-12-04T07:02:44Z",
+    "openIssues": 2297,
+    "stars": 29088,
+    "updated": "2026-12-05T07:04:35Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-04T07:05:15.016Z"
+    "fetchedAt": "2026-12-05T07:04:52.315Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
