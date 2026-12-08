@@ -199,9 +199,9 @@
     "license": "Apache-2.0",
     "openIssues": 9,
     "stars": 1,
-    "updated": "2026-12-06T21:35:48Z",
+    "updated": "2026-12-07T14:46:08Z",
     "repo": "backblaze-b2-samples/aistore-b2-cosmos-video-curation",
-    "fetchedAt": "2026-12-07T07:07:21.255Z"
+    "fetchedAt": "2026-12-08T07:04:54.000Z"
   },
   "aistore-b2-gr00t-robotics-training": {
     "archived": false,
@@ -211,9 +211,9 @@
     "license": "Apache-2.0",
     "openIssues": 7,
     "stars": 2,
-    "updated": "2026-12-06T23:43:48Z",
+    "updated": "2026-12-07T20:35:36Z",
     "repo": "backblaze-b2-samples/aistore-b2-gr00t-robotics-training",
-    "fetchedAt": "2026-12-07T07:07:21.178Z"
+    "fetchedAt": "2026-12-08T07:04:53.924Z"
   },
   "albumentations-dataset-augmentation": {
     "archived": false,
@@ -266,14 +266,14 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 79,
+    "forks": 77,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 8,
+    "openIssues": 7,
     "stars": 15,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-07T07:07:20.971Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -281,11 +281,11 @@
     "forks": 16,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 3,
+    "openIssues": 4,
     "stars": 14,
     "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-12-05T07:04:52.297Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "awesome-image-generation": {
     "archived": false,
@@ -338,14 +338,14 @@
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 76,
+    "forks": 77,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 6,
+    "openIssues": 7,
     "stars": 47,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-05T07:04:52.315Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "b2-action": {
     "archived": false,
@@ -353,11 +353,11 @@
     "forks": 3,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 65,
+    "openIssues": 71,
     "stars": 9,
-    "updated": "2026-12-01T06:06:48Z",
+    "updated": "2026-12-07T23:35:42Z",
     "repo": "backblaze-labs/b2-action",
-    "fetchedAt": "2026-12-01T07:12:11.010Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "b2-mcp": {
     "archived": false,
@@ -367,9 +367,9 @@
     "license": "MIT",
     "openIssues": 59,
     "stars": 50,
-    "updated": "2026-12-06T18:35:47Z",
+    "updated": "2026-12-07T17:24:14Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-12-07T07:07:21.171Z"
+    "fetchedAt": "2026-12-08T07:04:53.392Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -450,10 +450,10 @@
     "lang": "Python",
     "license": "MIT",
     "openIssues": 4,
-    "stars": 44,
+    "stars": 45,
     "updated": "2026-11-28T02:34:19Z",
     "repo": "backblaze-labs/claude-skill-b2-cloud-storage",
-    "fetchedAt": "2026-11-28T07:04:52.138Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "clay-geospatial-embeddings": {
     "archived": false,
@@ -498,10 +498,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 23,
-    "stars": 2,
+    "stars": 3,
     "updated": "2026-11-30T15:27:20Z",
     "repo": "backblaze-b2-samples/clip-video-scene-search",
-    "fetchedAt": "2026-12-06T07:04:49.901Z"
+    "fetchedAt": "2026-12-08T07:04:53.342Z"
   },
   "clip-visual-product-search": {
     "archived": false,
@@ -590,14 +590,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4087,
+    "forks": 4092,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 606,
-    "stars": 17264,
-    "updated": "2026-12-07T01:44:17Z",
+    "openIssues": 612,
+    "stars": 17268,
+    "updated": "2026-12-08T05:32:51Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-07T07:07:20.833Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "data-encryption": {
     "archived": false,
@@ -1238,14 +1238,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6715,
+    "forks": 6725,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2301,
-    "stars": 29112,
-    "updated": "2026-12-07T06:40:31Z",
+    "openIssues": 2307,
+    "stars": 29137,
+    "updated": "2026-12-08T07:03:41Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-07T07:07:21.137Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1699,9 +1699,9 @@
     "license": "MIT",
     "openIssues": 9,
     "stars": 17,
-    "updated": "2026-11-30T15:28:23Z",
+    "updated": "2026-12-07T15:33:17Z",
     "repo": "backblaze-b2-samples/vibe-coding-starter-kit",
-    "fetchedAt": "2026-12-01T07:12:11.010Z"
+    "fetchedAt": "2026-12-08T07:04:53.370Z"
   },
   "video-semantic-search": {
     "archived": false,
