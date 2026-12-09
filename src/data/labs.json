@@ -6746,6 +6746,120 @@
           "support": "Open an issue on the GitHub repository; there is no SLA."
         }
       }
+    },
+    {
+      "id": "lightly-b2-active-learning-selection",
+      "title": "Lightly Active Learning Image Selection",
+      "tagline": "Pick diverse images to label from an unlabeled pool in B2.",
+      "description": "A Python CLI that embeds an unlabeled image pool stored in Backblaze B2 with the open-source Lightly library (SimCLR trained from scratch, no pretrained weights), selects a diverse subset with farthest-point sampling, and writes the selection back to B2 with a manifest of presigned links for labelers.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/lightly-b2-active-learning-selection",
+      "tags": [
+        "backblaze-b2",
+        "lightly",
+        "active-learning",
+        "self-supervised-learning",
+        "embeddings",
+        "farthest-point-sampling",
+        "data-curation",
+        "pytorch",
+        "boto3",
+        "s3-compatible"
+      ],
+      "repo": "backblaze-b2-samples/lightly-b2-active-learning-selection",
+      "detail": {
+        "metaDescription": "Choose which images to label first: a Python CLI that embeds an unlabeled image pool in Backblaze B2 with Lightly and selects a diverse subset by farthest-point sampling.",
+        "audience": "ML engineers and AI coding agents with more unlabeled camera, inspection or overhead images in object storage than labeling budget, who want a first labeling batch that spans the pool.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Lightly",
+            "role": "Open-source self-supervised learning library: SimCLR transform, projection head and NT-Xent loss"
+          },
+          {
+            "name": "PyTorch + torchvision",
+            "role": "Trains a ResNet-18 from scratch on the pool (no pretrained weights) on Apple MPS, CUDA or CPU"
+          },
+          {
+            "name": "Farthest-point sampling",
+            "role": "The sample's own selection code over normalized, PCA-reduced embeddings"
+          },
+          {
+            "name": "pyarrow",
+            "role": "Parquet shards for embeddings and selected subsets"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible storage for the image pool, model checkpoint, embeddings, selections and presigned-link manifests"
+          },
+          {
+            "name": "uv + make",
+            "role": "Python environment setup and the demo, test and cleanup commands"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/lightly-b2-active-learning-selection-1.webp",
+            "width": 1600,
+            "height": 625,
+            "alt": "Terminal output of make demo showing SimCLR training, farthest-point selection of 10 images, read-back verification and the selection report",
+            "caption": "An excerpt of the README's expected make demo output on 3,000 EuroSAT tiles: the 10 selected images cover 9 of 10 classes, against a mean of 6.488 for random subsets."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/lightly-b2-active-learning-selection.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Image pool in B2",
+            "description": "Upload a folder of unlabeled images to a bucket and stream them back in parallel for embedding."
+          },
+          {
+            "title": "Self-supervised embeddings",
+            "description": "Train a ResNet-18 from scratch on the pool with Lightly's SimCLR components, with no labels and no pretrained weights, and store the checkpoint and Parquet embedding shards in B2."
+          },
+          {
+            "title": "Diverse subset selection",
+            "description": "Pick the images to label with farthest-point sampling, skipping anything chosen in earlier rounds."
+          },
+          {
+            "title": "Labeler hand-off",
+            "description": "Write the selection and a manifest of presigned download links back to B2, so labelers get the images without bucket access."
+          },
+          {
+            "title": "Coverage report",
+            "description": "With a labeled check set, compare the classes a selection covers against 1,000 seeded random subsets of the same size."
+          },
+          {
+            "title": "Exact cleanup",
+            "description": "Demo and test runs read every object back, then delete exactly the object versions they wrote."
+          }
+        ],
+        "useWhen": [
+          "You have more unlabeled images than labeling budget and want a first batch that spans the pool instead of a random draw.",
+          "Your pool keeps growing in object storage and selection, labeling and training jobs all need the same images, embeddings and selections.",
+          "Your images are small, roughly fixed-size frames (camera, inspection or overhead tiles), thousands to tens of thousands of them.",
+          "You want a readable reference you can run end to end: the demo on EuroSAT satellite tiles selected 10 images covering 9 of 10 classes, against a random mean of 6.488."
+        ],
+        "avoidWhen": [
+          "You already have a strong pretrained backbone with a usable license: its embeddings will separate classes far better than a small model trained from scratch.",
+          "You need uncertainty-based selection from a model you are training: this sample selects by diversity only, before any labels exist.",
+          "You have millions of images: embedding holds the whole pool in memory and farthest-point sampling grows with pool size times budget.",
+          "You want a managed product with a labeling UI: this is a CLI and a reference, not a platform.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
