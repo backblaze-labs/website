@@ -6860,6 +6860,119 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "object-lock-incident-evidence",
+      "title": "Object Lock Incident Evidence",
+      "tagline": "Seal robot incident evidence in B2 with S3 Object Lock and legal holds.",
+      "description": "A Python CLI (boto3) that seals the video clips and telemetry from a robot incident window with S3 Object Lock retention or a legal hold on Backblaze B2, locks the dataset release and model version behind the robot's model in a provenance manifest, and reports every logged read of that evidence from bucket access logs.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence",
+      "tags": [
+        "backblaze-b2",
+        "s3-object-lock",
+        "legal-hold",
+        "worm-storage",
+        "data-provenance",
+        "access-logs",
+        "robotics",
+        "boto3",
+        "s3-compatible"
+      ],
+      "repo": "backblaze-b2-samples/b2-object-lock-incident-evidence",
+      "detail": {
+        "metaDescription": "Tamper-evident storage for robot incident evidence: a Python CLI that seals clips, telemetry, dataset and model versions with S3 Object Lock on Backblaze B2.",
+        "audience": "Robotics and ML platform engineers, and AI coding agents working for them, who must show later that incident video, telemetry and the exact dataset and model version behind a robot's behaviour were not changed after an incident.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Python 3.11+",
+            "role": "The b2-incident-evidence CLI, installable with uv tool install from GitHub"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible API for Object Lock retention, legal holds, versioned reads and bucket access logs"
+          },
+          {
+            "name": "S3 Object Lock",
+            "role": "Governance-mode retention per object (compliance mode only with an explicit confirmation flag) plus legal holds"
+          },
+          {
+            "name": "B2 bucket access logs",
+            "role": "Delivered log objects parsed into a best-effort list of reads of the sealed evidence"
+          },
+          {
+            "name": "uv + make",
+            "role": "Environment setup and the demo, test, audit, report and cleanup commands"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/object-lock-incident-evidence-1.webp",
+            "width": 1600,
+            "height": 708,
+            "alt": "Terminal output of b2-incident-evidence demo showing the evidence report, the Object Lock checks on a sealed clip and the read-back result",
+            "caption": "An excerpt of the README's expected demo output: 15 sealed versions in governance mode, delete and shorten attempts refused, and 14 of 14 objects read back matching the manifest."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/object-lock-incident-evidence.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Incident window selection",
+            "description": "Pick the clip and telemetry segments for one robot whose time ranges overlap an incident window, and preview them before sealing."
+          },
+          {
+            "title": "Seal with Object Lock",
+            "description": "Copy the selected evidence to an incident prefix with governance retention, a legal hold, or both, computing a SHA-256 for every object."
+          },
+          {
+            "title": "Locked provenance",
+            "description": "Pin the model version and the dataset release it was trained on by version id and SHA-256, and lock them in place without ever shortening an existing retention."
+          },
+          {
+            "title": "Manifest written last",
+            "description": "A locked manifest lists every sealed object, so an interrupted seal never presents half-written evidence as sealed."
+          },
+          {
+            "title": "Verified read-back",
+            "description": "Download every object by version id and check its size and SHA-256 against the oldest locked manifest version."
+          },
+          {
+            "title": "Evidence report and read audit",
+            "description": "Report lock and legal hold status for each sealed version, flag any later overwrite, and list logged reads from bucket access logs with requesters shown as pseudonyms."
+          },
+          {
+            "title": "Legal hold release and cleanup",
+            "description": "Release holds while keeping any shared model and dataset versions another open incident still needs, and delete exactly the versions the CLI wrote once retention expires."
+          }
+        ],
+        "useWhen": [
+          "You must show later that incident video, telemetry, and the exact dataset and model version behind a robot's behaviour were not changed after the incident.",
+          "You want a legal hold on evidence while an investigation is open, and time-based retention after it closes.",
+          "You want a best-effort list of who read the evidence, joined to the objects it protects.",
+          "You want a runnable reference: the demo seals 15 versions, shows a delete and a retention shortening refused with AccessDenied, and reads 14 of 14 objects back matching the manifest."
+        ],
+        "avoidWhen": [
+          "You need a complete, guaranteed audit trail of every access: access logs are best effort and can be late, incomplete or duplicated.",
+          "You cannot dedicate an Object Lock bucket, or you need to delete data on demand: retention blocks deletion until it expires.",
+          "Your objects are larger than 5 GB: the sample uses single-part uploads and copies through the machine running the CLI.",
+          "You need video processing, a web UI, or any legal or regulatory claim about the evidence.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
