@@ -7088,6 +7088,115 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "deface-b2-video-anonymization",
+      "title": "Video Face Anonymization with deface and B2",
+      "tagline": "Blur faces in video and images with deface on CPU before labeling.",
+      "description": "A Python CLI that reads restricted raw video and images from a private Backblaze B2 bucket, blurs faces with deface (CenterFace) on CPU, writes an anonymized release with a JSONL report row per file, and shares that release only through presigned links signed by a release-scoped key.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/deface-b2-video-anonymization",
+      "tags": [
+        "backblaze-b2",
+        "python",
+        "deface",
+        "face-blurring",
+        "face-detection",
+        "video-anonymization",
+        "dataset-anonymization",
+        "boto3",
+        "s3-compatible"
+      ],
+      "repo": "backblaze-b2-samples/deface-b2-video-anonymization",
+      "detail": {
+        "metaDescription": "A Python CLI that blurs faces in video and images with deface on CPU, keeps raw footage restricted in Backblaze B2 and shares the anonymized release via presigned links.",
+        "audience": "Python and data engineers on vehicle fleet and robotics teams, and AI coding agents working for them, who need faces blurred in captured footage before labelers, vendors or partners see it, while raw footage stays readable only by the anonymization job.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Python 3.12 + uv",
+            "role": "The b2-face-anonymize CLI with ingest, anonymize, verify, release, cleanup and demo commands, plus a make wrapper for install, demo and tests"
+          },
+          {
+            "name": "deface 1.5.0 + CenterFace",
+            "role": "Open-source face detection and ellipse blur, run through onnxruntime pinned to the CPU execution provider"
+          },
+          {
+            "name": "imageio-ffmpeg",
+            "role": "Decodes and re-encodes videos as H.264 with the same resolution, frame rate and frame count"
+          },
+          {
+            "name": "boto3",
+            "role": "S3-compatible API calls: put_object, multipart upload, head_object, get_object, list_objects_v2 and generate_presigned_url"
+          },
+          {
+            "name": "Backblaze B2",
+            "role": "Private bucket holding raw footage, the anonymized release and the JSONL reports, each reachable only through prefix-scoped application keys"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/deface-b2-video-anonymization-1.webp",
+            "width": 1600,
+            "height": 800,
+            "alt": "Terminal output of b2-face-anonymize demo showing deface blurring a 300-frame clip on CPU, the verification and key-scope checks passing, and the faces found per file",
+            "caption": "Excerpt of the demo output from the README: face detection on CPU, checks that each scoped key is refused outside its prefix, and detections per example file. The example footage shows synthetic people who do not exist."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/deface-b2-video-anonymization.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Restricted raw footage",
+            "description": "Uploads raw clips and images to raw/<site>/<date>/ with SHA-256 read-back, never overwrites them, and lets only the anonymization job's key read that prefix."
+          },
+          {
+            "title": "Face blurring on CPU",
+            "description": "Detects faces with deface's CenterFace model on onnxruntime's CPU provider and blurs them, keeping each video's resolution, frame rate and frame count."
+          },
+          {
+            "title": "Per-file JSONL reports",
+            "description": "Writes one report row per raw file with detections, frames with faces, detector, deface version, execution provider, threshold, sizes and SHA-256 values."
+          },
+          {
+            "title": "Scoped keys, verified",
+            "description": "Uses four prefix-scoped keys and checks that each one is refused outside its prefix, including the release key's access to raw footage."
+          },
+          {
+            "title": "Presigned release",
+            "description": "Shares the anonymized release only through time-limited GET links signed by the release key, recorded in a local delivery manifest."
+          },
+          {
+            "title": "Recorded cleanup",
+            "description": "Deletes exactly the object versions a run recorded, so a demo never removes anything it did not write."
+          }
+        ],
+        "useWhen": [
+          "Vehicles or robots capture video or photos that show bystanders, and faces must be blurred before labelers, vendors or partners see them.",
+          "Raw footage must be retained but readable only by the anonymization job.",
+          "You want a per-file record of what was detected and with which detector settings.",
+          "You want to run anonymization on your own CPUs instead of sending footage to a hosted API."
+        ],
+        "avoidWhen": [
+          "You need other identifiers removed, such as license plates, name tags, screens or voices: deface only detects faces.",
+          "You need a guarantee that every face is removed: detection is best effort, so keep a human spot-check in your process.",
+          "You need real-time or on-device anonymization, or a review UI.",
+          "Surveillance or CCTV monitoring of people: out of scope for this sample.",
+          "You need privacy-regulation compliance claims, a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
