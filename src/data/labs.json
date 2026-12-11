@@ -6973,6 +6973,121 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "djl-b2-capture-auto-labeling",
+      "title": "DJL Object Detection on B2 Capture",
+      "tagline": "Label images as they land in B2 with DJL and hand off batches.",
+      "description": "A Java worker that watches a capture prefix in a private Backblaze B2 bucket, runs a pinned RT-DETR detector with DJL and ONNX Runtime on CPU, writes per-frame detections and a manifest last, and hands a finished batch to a consumer with a prefix-scoped, time-limited download token.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["java"],
+      "url": "https://github.com/backblaze-b2-samples/djl-b2-capture-auto-labeling",
+      "tags": [
+        "backblaze-b2",
+        "java",
+        "djl",
+        "object-detection",
+        "onnx-runtime",
+        "rt-detr",
+        "auto-labeling",
+        "b2-sdk-java",
+        "download-authorization"
+      ],
+      "repo": "backblaze-b2-samples/djl-b2-capture-auto-labeling",
+      "detail": {
+        "metaDescription": "A Java worker that runs a pinned RT-DETR detector with DJL on images landing in a private Backblaze B2 bucket and hands finished batches to a consumer.",
+        "audience": "JVM backend engineers, and AI coding agents working for them, who need to label images as they arrive in Backblaze B2 and give another service time-limited access to one finished batch without sharing an application key.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Java 21 + Gradle",
+            "role": "The worker, producer, consumer and CLI, with a make wrapper for setup, tests, demo and cleanup"
+          },
+          {
+            "name": "b2-sdk-java 6.5.0",
+            "role": "Official Backblaze B2 Java SDK, native API only: uploads, downloads, file name listing and download authorization"
+          },
+          {
+            "name": "DJL 0.40.0 + ONNX Runtime",
+            "role": "CPU inference of the pinned RT-DETR r18vd detector, verified by SHA-1 before it loads"
+          },
+          {
+            "name": "Backblaze B2",
+            "role": "Private bucket holding the model, the captured frames, per-frame detection JSON, the manifest and the worker state"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/djl-b2-capture-auto-labeling-1.webp",
+            "width": 960,
+            "height": 720,
+            "alt": "A bicycle photo with the detector's boxes drawn on the bicycle and the person riding it",
+            "caption": "Boxes drawn by the annotate command on the first demo frame: 2 detections, a bicycle and a person."
+          },
+          {
+            "src": "/screenshots/djl-b2-capture-auto-labeling-2.webp",
+            "width": 960,
+            "height": 720,
+            "alt": "A car park photo with boxes and labels drawn on the parked cars",
+            "caption": "The second demo frame: 11 detections, nine cars and a truck among them."
+          },
+          {
+            "src": "/screenshots/djl-b2-capture-auto-labeling-3.webp",
+            "width": 960,
+            "height": 720,
+            "alt": "A dog on a dirt road with one box drawn around the dog",
+            "caption": "The third demo frame: 1 detection, the dog. The frames are CC0 photos from Wikimedia Commons."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/djl-b2-capture-auto-labeling.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Polling worker",
+            "description": "Lists a capture prefix with fileNames on every pass, so frames that arrive late or out of order are still found, and keeps working when one batch fails."
+          },
+          {
+            "title": "On-CPU detection",
+            "description": "Runs a pinned Apache-2.0 RT-DETR detector with DJL and ONNX Runtime and writes one detection JSON per frame, explicitly empty when nothing is found."
+          },
+          {
+            "title": "Manifest written last",
+            "description": "Writes the manifest, with checksums and the model identity, only after the producer's descriptor is sealed and every frame has a verified result, so a restart repeats nothing."
+          },
+          {
+            "title": "Scoped handoff",
+            "description": "Asks B2 for a download token limited to one batch prefix and a short lifetime, so a consumer without an application key can fetch and verify the batch."
+          },
+          {
+            "title": "Optional webhook",
+            "description": "Accepts signed Event Notifications to trigger an immediate pass; polling stays the default path and the webhook is not validated against real events here."
+          }
+        ],
+        "useWhen": [
+          "A JVM service has to label images as they land in a private B2 bucket.",
+          "Another service should read one finished batch for a limited time without receiving an application key.",
+          "You want a pinned model and a manifest that records which model produced which results.",
+          "You want a runnable reference: the demo detects 2, 11 and 1 objects in three frames against real B2 and removes what it wrote."
+        ],
+        "avoidWhen": [
+          "You need Python batch labeling on GPUs, or foundation-model labeling and distillation: see the related Ray Data and Autodistill samples.",
+          "You need several workers on one state prefix: coordination is out of scope.",
+          "Your frames or models are larger than the small-file upload limits: the sample never uses large-file upload or resume.",
+          "You need performance, pricing or egress figures: the sample makes no such claims.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
