@@ -7336,6 +7336,147 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "cosmos-transfer-synthetic-robot-data",
+      "title": "Cosmos Transfer Synthetic Robot Data",
+      "tagline": "Traceable synthetic robot video with NVIDIA Cosmos-Transfer2.5 and B2",
+      "description": "Generate synthetic robot training video with NVIDIA Cosmos-Transfer2.5 and publish it to Backblaze B2 as immutable, checksummed dataset releases, with every clip traced back to its real capture, control video and seed.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["python", "typescript"],
+      "url": "https://github.com/backblaze-b2-samples/cosmos-transfer-synthetic-robot-data",
+      "tags": [
+        "backblaze-b2",
+        "synthetic-data",
+        "nvidia-cosmos",
+        "robotics",
+        "robot-learning",
+        "data-lineage",
+        "dataset-versioning",
+        "physical-ai"
+      ],
+      "repo": "backblaze-b2-samples/cosmos-transfer-synthetic-robot-data",
+      "detail": {
+        "metaDescription": "Generate synthetic robot training video with NVIDIA Cosmos-Transfer2.5 and publish checksummed, traceable dataset releases to Backblaze B2.",
+        "audience": "Developers and AI coding agents building robot learning datasets who need synthetic video variations of real captures, with every clip traceable to its source capture, control input and generation settings.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Next.js 16 + React 19",
+            "role": "Dashboard UI for captures, runs and releases"
+          },
+          {
+            "name": "Tailwind CSS v4 + shadcn/ui + TanStack Query",
+            "role": "Interface components and client-side data fetching"
+          },
+          {
+            "name": "FastAPI + Pydantic v2 (Python 3.12)",
+            "role": "Layered API, run queue and release publishing"
+          },
+          {
+            "name": "NVIDIA Cosmos-Transfer2.5-2B + PyTorch",
+            "role": "Edge-controlled video generation with guardrails, in a pinned Python 3.10 environment on the GPU host"
+          },
+          {
+            "name": "OpenCV + imageio-ffmpeg",
+            "role": "Canny edge control videos and MP4 container tags"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible storage for captures, controls, clips, manifests and releases"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/cosmos-transfer-synthetic-robot-data-1.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Dataset library listing Cosmos generation runs with status, clip count and release",
+            "caption": "Every synthetic run with its status, generator, clip count and the release it was published as."
+          },
+          {
+            "src": "/screenshots/cosmos-transfer-synthetic-robot-data-2.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Captures tab listing robot captures with size, SHA-256 and license",
+            "caption": "The real robot captures staged in B2, each with its size, SHA-256 and license."
+          },
+          {
+            "src": "/screenshots/cosmos-transfer-synthetic-robot-data-3.webp",
+            "width": 1600,
+            "height": 1016,
+            "alt": "Run page showing the source capture, Canny edge control and generated clip side by side with lineage tags",
+            "caption": "Source capture, Canny edge control and generated clip for one manifest entry, with the guardrail result and synthetic tags."
+          },
+          {
+            "src": "/screenshots/cosmos-transfer-synthetic-robot-data-4.webp",
+            "width": 1600,
+            "height": 1131,
+            "alt": "Release page listing the objects in _SUCCESS.json with SHA-256 and the released clip with its lineage",
+            "caption": "An immutable release prefix with the SHA-256 of every object, a checksum check and each clip's lineage."
+          },
+          {
+            "src": "/screenshots/cosmos-transfer-synthetic-robot-data-5.webp",
+            "width": 1600,
+            "height": 1600,
+            "alt": "New run form with robot, session, source clips, prompt, seed and the fixed generation preset",
+            "caption": "Pick captures, describe each variation with a prompt and seed, and review the fixed generation preset."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/cosmos-transfer-synthetic-robot-data.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Capture staging",
+            "description": "Stage real robot captures from B2 and check each one against its recorded SHA-256 and license before generation."
+          },
+          {
+            "title": "Edge controls",
+            "description": "Build a Canny edge control video for every source clip and store it with the run, so the exact control the model used is kept."
+          },
+          {
+            "title": "Guarded generation",
+            "description": "Generate fixed-seed Cosmos-Transfer2.5-2B variations on one GPU with every guardrail enabled, or use the stub generator on a laptop."
+          },
+          {
+            "title": "Lineage manifest",
+            "description": "Record per clip the source key and checksum, prompt, controls, model and revision, license, seed and a synthetic label, and tag each MP4 as synthetic."
+          },
+          {
+            "title": "Immutable releases",
+            "description": "Publish versioned release prefixes with server-side copies and a _SUCCESS.json holding the SHA-256 of every object, then re-check them byte for byte."
+          },
+          {
+            "title": "Replay and bucket explorer",
+            "description": "Re-run one manifest entry with the same settings, and browse, preview and download every object in the bucket."
+          }
+        ],
+        "useWhen": [
+          "A few real robot captures must become a larger synthetic training set and every clip must stay auditable back to its capture, control, prompt, seed and model revision.",
+          "You want to try the full capture, generate, publish flow on a laptop with the stub generator before moving to a GPU host.",
+          "You have one NVIDIA GPU (an A100 80GB was measured at about 60 GB peak memory for a 4 s clip) and want real Cosmos-Transfer2.5 generation with guardrails on.",
+          "You need dataset releases that can be re-checked against their SHA-256 checksums in B2 at any time."
+        ],
+        "avoidWhen": [
+          "You need to edit a finished run: runs are lineage records, so changing settings means starting a new run from them.",
+          "You need multi-GPU batch scheduling, training, Isaac Sim, or controls other than Canny edge.",
+          "You need a configurable generation preset or the ability to disable guardrails: the preset is fixed and the guardrails stay on under the NVIDIA Open Model License.",
+          "You need several writers on the same bucket prefix: runs queue one at a time in a single in-process worker.",
+          "You want text-to-video generation archived in B2 rather than video-to-video variations of robot captures: see wan-video-generation-archive.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
+        }
+      }
     }
   ]
 }
