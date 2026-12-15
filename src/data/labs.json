@@ -7207,6 +7207,18 @@
       "type": "sample",
       "languages": ["typescript", "python"],
       "url": "https://github.com/backblaze-b2-samples/ai-video-dubbing-voice-clone-lip-sync",
+      "tags": [
+        "backblaze-b2",
+        "video-dubbing",
+        "voice-cloning",
+        "lip-sync",
+        "whisper",
+        "openvoice",
+        "melotts",
+        "tbdub",
+        "musetalk",
+        "s3-compatible"
+      ],
       "repo": "backblaze-b2-samples/ai-video-dubbing-voice-clone-lip-sync",
       "detail": {
         "metaDescription": "Open source AI video dubbing sample: transcribe, translate, clone a consented voice and lip-sync video with open models on one GPU, with every output kept in Backblaze B2.",
