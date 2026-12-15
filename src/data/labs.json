@@ -7197,6 +7197,133 @@
           "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
         }
       }
+    },
+    {
+      "id": "ai-video-dubbing-voice-clone-lip-sync",
+      "title": "AI Video Dubbing with Voice Clone and Lip Sync",
+      "tagline": "Dub video into several languages with open models, a consented voice and B2.",
+      "description": "A Next.js and FastAPI sample that transcribes, translates, clones a consented voice and lip-syncs a source video into several languages with open models on one GPU (Whisper, MADLAD-400, OpenVoice V2 with MeloTTS, TBDub V1.1 Student; MuseTalk 1.5 optional), keeping every stage output, language variant and consent record in Backblaze B2 under one job with a manifest.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["typescript", "python"],
+      "url": "https://github.com/backblaze-b2-samples/ai-video-dubbing-voice-clone-lip-sync",
+      "repo": "backblaze-b2-samples/ai-video-dubbing-voice-clone-lip-sync",
+      "detail": {
+        "metaDescription": "Open source AI video dubbing sample: transcribe, translate, clone a consented voice and lip-sync video with open models on one GPU, with every output kept in Backblaze B2.",
+        "audience": "Localization and media engineers who dub their own video libraries with open models on a single GPU and must keep every intermediate traceable, and the AI coding agents working with them.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Next.js 16 + React 19",
+            "role": "Dashboard UI with Tailwind v4, shadcn/ui and TanStack Query for jobs, speakers, variants and the bucket explorer"
+          },
+          {
+            "name": "FastAPI + Python 3.12",
+            "role": "Layered API with Pydantic v2 that queues dubbing jobs, checks consent and writes the job manifest after every stage"
+          },
+          {
+            "name": "Whisper large-v3-turbo",
+            "role": "Transcription with segment timestamps and language auto-detect"
+          },
+          {
+            "name": "MADLAD-400 3B or M2M100 1.2B",
+            "role": "Translation of each transcript segment into every target language"
+          },
+          {
+            "name": "MeloTTS + OpenVoice V2",
+            "role": "Text-to-speech per segment, converted to the consented speaker's tone color and time-fitted to its slot"
+          },
+          {
+            "name": "TBDub V1.1 Student",
+            "role": "Default lip sync on a Linux host with CUDA 12.8; MuseTalk 1.5 is the optional alternative for Apple MPS or CUDA hosts without the TBDub runtime"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "One S3-compatible client storing the source, every stage output and each language variant under one job prefix, with presigned review links"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/ai-video-dubbing-voice-clone-lip-sync-1.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Jobs library listing two dubbing jobs with their languages and status",
+            "caption": "Jobs: every dubbing job with its speaker, target languages, stage progress and status."
+          },
+          {
+            "src": "/screenshots/ai-video-dubbing-voice-clone-lip-sync-2.webp",
+            "width": 1600,
+            "height": 1377,
+            "alt": "New dubbing job form with source upload, speaker, languages, translation model and lip-sync model",
+            "caption": "New job: upload the source straight to B2, pick a consented speaker, the target languages, the translation model and the lip-sync model."
+          },
+          {
+            "src": "/screenshots/ai-video-dubbing-voice-clone-lip-sync-3.webp",
+            "width": 1600,
+            "height": 1522,
+            "alt": "Dubbing job detail with per-language transcript and translation editor and the stage table",
+            "caption": "Job detail: per-language players, an editable translation per segment, and every stage with its model, pinned revision, license, checksum and timing."
+          },
+          {
+            "src": "/screenshots/ai-video-dubbing-voice-clone-lip-sync-4.webp",
+            "width": 1600,
+            "height": 1000,
+            "alt": "Variants page grouping AI-dubbed language variants by video",
+            "caption": "Variants: every AI-dubbed, lip-synced variant grouped by video, with presigned review links."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/ai-video-dubbing-voice-clone-lip-sync.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Dubbing jobs",
+            "description": "Transcribes, translates, voices and lip-syncs a source video per target language, loading one model family at a time so peak GPU memory is the largest single stage."
+          },
+          {
+            "title": "Consented speakers",
+            "description": "Clones a voice only from a reference sample stored with a written consent record, checked before a job is queued and again before any voice model loads; revoking it blocks future cloning."
+          },
+          {
+            "title": "Job manifest",
+            "description": "Records every stage output with its checksum, the model and pinned revision that produced it, its license and the consent record, so Run / Resume skips stages whose stored output still matches."
+          },
+          {
+            "title": "Translation edit and re-render",
+            "description": "Fix one translated segment and re-render only that language instead of redoing the whole job."
+          },
+          {
+            "title": "Variants and review links",
+            "description": "Browse AI-dubbed variants grouped by video and share them through presigned review links instead of a public bucket; every render is labelled AI-dubbed in object metadata, MP4 tags and the manifest."
+          },
+          {
+            "title": "Bucket explorer",
+            "description": "Browse, preview and download every object in the bucket, with image dimensions, EXIF, PDF info and checksums."
+          }
+        ],
+        "useWhen": [
+          "You dub your own single-speaker videos into several languages with self-hosted open models on one GPU.",
+          "Every intermediate (transcript, translation, synthetic speech, lip-synced video) must stay stored and traceable to the model revision and license that produced it.",
+          "A voice may be cloned only under a recorded consent, and every output must be labelled as AI-dubbed.",
+          "You want to fix one translated line and re-render a single language without reprocessing the rest."
+        ],
+        "avoidWhen": [
+          "Your videos have several speakers: the pipeline dubs one speaker per video and speaker diarization is out of scope.",
+          "You need a hosted voice or dubbing API instead of models on your own GPU: see Genblaze for hosted providers with B2 storage.",
+          "You have no Linux CUDA 12.8 host for TBDub and need full-quality lip sync: MuseTalk 1.5 runs on Apple MPS or other CUDA hosts but regenerates a 256x256 mouth region that looks softer, and CPU-only hosts default to audio-only dubs.",
+          "You need authentication or a production deployment out of the box: the API has no authentication, is meant for a private host, and there is no one-click deploy.",
+          "You cannot review model licenses: the MIT license covers the code, not the model weights, and the Spanish voice frontend and MuseTalk weights carry commercial-use notes."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems through the repository's GitHub issues; this is an unsupported open source sample with no service-level agreement (SLA)."
+        }
+      }
     }
   ]
 }
