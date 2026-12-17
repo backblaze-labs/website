@@ -7602,6 +7602,16 @@
       "description": "A TypeScript library and CLI that copy a pinned Hugging Face model revision to Backblaze B2 with a SHA-256 manifest, then point Transformers.js at the bucket with env.remoteHost and env.remotePathTemplate so Node and the browser load the ONNX model from B2, using the official @backblaze-labs/b2-sdk.",
       "categories": ["ai-ml"],
       "type": "sample",
+      "tags": [
+        "transformers-js",
+        "onnx",
+        "huggingface",
+        "model-hosting",
+        "self-hosted-models",
+        "sentence-embeddings",
+        "webgpu",
+        "backblaze-b2"
+      ],
       "languages": ["typescript", "javascript"],
       "url": "https://github.com/backblaze-b2-samples/transformersjs-b2-model-hosting",
       "repo": "backblaze-b2-samples/transformersjs-b2-model-hosting",
