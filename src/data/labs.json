@@ -7483,7 +7483,7 @@
       "title": "Airflow B2 Capture Curation",
       "tagline": "Versioned robot dataset releases from MCAP and video in B2",
       "description": "An Apache Airflow DAG that discovers raw robot MCAP logs and MP4 camera clips in Backblaze B2, quarantines corrupt or incomplete captures, transforms the rest with FFmpeg and MCAP, and publishes versioned dataset releases with the manifest written last, plus Airflow task logs stored in B2.",
-      "categories": ["data-pipelines", "ai-ml"],
+      "categories": ["data-pipelines"],
       "type": "sample",
       "languages": ["python"],
       "url": "https://github.com/backblaze-b2-samples/airflow-b2-capture-curation",
