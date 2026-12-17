@@ -7594,6 +7594,93 @@
           "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
         }
       }
+    },
+    {
+      "id": "rust-high-throughput-transfer",
+      "title": "Parallel Model Weight Staging in Rust",
+      "tagline": "Resume parallel model weight transfers with Backblaze B2.",
+      "description": "Rust CLI and library for resumable parallel model weight staging with SHA-256 verification and cold-start reports on Backblaze B2.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "tags": [
+        "backblaze-b2",
+        "cloudstorage",
+        "model-weights",
+        "multipart-upload",
+        "ranged-download",
+        "rust"
+      ],
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/b2-rust-high-throughput-transfer",
+      "docs": "https://github.com/backblaze-b2-samples/b2-rust-high-throughput-transfer/blob/main/docs/walkthrough.md",
+      "featured": false,
+      "repo": "backblaze-b2-samples/b2-rust-high-throughput-transfer",
+      "detail": {
+        "metaDescription": "Rust CLI and library for resumable parallel model weight staging with SHA-256 verification and cold-start reports on Backblaze B2.",
+        "audience": "Developers staging fixed model versions onto Linux or macOS nodes for inference or training.",
+        "license": {
+          "name": "MIT",
+          "url": "https://github.com/backblaze-b2-samples/b2-rust-high-throughput-transfer/blob/main/LICENSE"
+        },
+        "techStack": [
+          {
+            "name": "Rust",
+            "role": "Command-line tool and reusable transfer library"
+          },
+          {
+            "name": "Backblaze Rust SDK",
+            "role": "Native multipart upload and ranged downloads from Backblaze B2"
+          },
+          {
+            "name": "Tokio",
+            "role": "Asynchronous transfer workers"
+          },
+          {
+            "name": "SHA-256",
+            "role": "Shard verification against the published manifest"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/rust-high-throughput-transfer-1.webp",
+            "width": 1440,
+            "height": 756,
+            "alt": "Terminal output from a resumed 2 GiB pull showing shard verification, throughput, and cold-start time.",
+            "caption": "Recorded 2 GiB test on macOS. The resumed pull reused a completed range. The node's receive ceiling was measured separately in download-only mode."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/rust-high-throughput-transfer.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Publish model shards in parallel",
+            "description": "Upload parts to Backblaze B2 concurrently and publish a SHA-256 manifest for the model version."
+          },
+          {
+            "title": "Stage and resume on local disk",
+            "description": "Fetch ranges concurrently within the configured memory budget and reuse completed work after an interruption."
+          },
+          {
+            "title": "Verify shards and report cold start",
+            "description": "Verify each assembled shard before making it ready and record throughput, the share of the measured receive ceiling, and staging time."
+          }
+        ],
+        "useWhen": [
+          "You need to stage a fixed model version onto local disks before loading weights.",
+          "You want to measure transfer throughput and verification time on the target node."
+        ],
+        "avoidWhen": [
+          "You need continuous synchronization or bucket-wide backups.",
+          "You update weights in place or run concurrent publishers for the same version."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Use the repository issues to report problems with this sample, which has no service-level agreement."
+        }
+      }
     }
   ]
 }
