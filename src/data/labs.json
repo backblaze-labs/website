@@ -7477,6 +7477,123 @@
           "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
         }
       }
+    },
+    {
+      "id": "airflow-b2-capture-curation",
+      "title": "Airflow B2 Capture Curation",
+      "tagline": "Versioned robot dataset releases from MCAP and video in B2",
+      "description": "An Apache Airflow DAG that discovers raw robot MCAP logs and MP4 camera clips in Backblaze B2, quarantines corrupt or incomplete captures, transforms the rest with FFmpeg and MCAP, and publishes versioned dataset releases with the manifest written last, plus Airflow task logs stored in B2.",
+      "categories": ["data-pipelines", "ai-ml"],
+      "type": "sample",
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/airflow-b2-capture-curation",
+      "tags": [
+        "backblaze-b2",
+        "apache-airflow",
+        "robotics",
+        "data-curation",
+        "dataset-versioning",
+        "mcap"
+      ],
+      "repo": "backblaze-b2-samples/airflow-b2-capture-curation",
+      "detail": {
+        "metaDescription": "An Apache Airflow DAG that curates robot MCAP logs and MP4 clips in Backblaze B2 into versioned dataset releases, with quarantine and a manifest written last.",
+        "audience": "Robotics and data engineers who already run Airflow and want scheduled, auditable training-dataset releases built from raw MCAP logs and camera video in S3-compatible object storage, without writing custom operators.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Apache Airflow 3.4.1",
+            "role": "Scheduled DAG that discovers, validates, transforms and publishes captures, run standalone or with Docker Compose"
+          },
+          {
+            "name": "Airflow Amazon provider (S3Hook) + boto3",
+            "role": "S3-compatible access to Backblaze B2 for captures, releases and task logs, including Airflow remote logging"
+          },
+          {
+            "name": "MCAP Python library",
+            "role": "CRC-checked reading and downsampling of robot logs"
+          },
+          {
+            "name": "FFmpeg and ffprobe",
+            "role": "MP4 structure checks and transcoding of camera clips"
+          },
+          {
+            "name": "Python 3.12 + uv",
+            "role": "The b2-capture-curation command line for demo, upload, run, summary and cleanup"
+          },
+          {
+            "name": "Backblaze B2 (S3-compatible API)",
+            "role": "One bucket for raw captures, quarantine, staging, versioned releases and Airflow task logs"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/airflow-b2-capture-curation-1.webp",
+            "width": 1600,
+            "height": 332,
+            "alt": "Terminal output of b2-capture-curation demo showing release v1 with 4 episodes, 2 quarantined captures with their reasons, and 8 of 8 files matching the manifest",
+            "caption": "An excerpt of the README's expected demo output: four good captures released as v1, a corrupt log and a truncated MP4 quarantined with their reasons, and 8 of 8 files matching the manifest's size and SHA-256."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/airflow-b2-capture-curation.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Scheduled discovery",
+            "description": "Each run finds new MCAP and MP4 pairs under raw/<site>/<date>/ in B2. A pair missing one file waits 60 minutes by default before it is treated as incomplete."
+          },
+          {
+            "title": "Validation with quarantine",
+            "description": "Checks MCAP records and CRCs and MP4 structure through ffprobe. Corrupt or incomplete captures are copied to raw/quarantine/ with a quarantine.json giving the reason."
+          },
+          {
+            "title": "FFmpeg and MCAP transforms",
+            "description": "Re-encodes each camera clip (320 px wide, 10 fps, no audio) and downsamples selected MCAP topics to 10 Hz into a per-run staging prefix. Settings are DAG params."
+          },
+          {
+            "title": "Manifest-written-last releases",
+            "description": "Publishes datasets/<name>/v<n>/ with manifest.json copied last, listing each file's size and SHA-256 and each source capture's key and SHA-256. A version folder without a manifest is never a release."
+          },
+          {
+            "title": "Raw captures left untouched",
+            "description": "Raw captures are never changed or removed. Quarantine and releases are copies, so every release can be traced back to its sources."
+          },
+          {
+            "title": "Task logs in B2",
+            "description": "Airflow remote logging writes each task attempt's log to airflow/logs/ in the same bucket as the data."
+          },
+          {
+            "title": "Demo, summary and cleanup commands",
+            "description": "A single command runs the example captures through one scheduled cycle and downloads every released file to check it against the manifest. Another command removes everything written under the demo's root prefix."
+          }
+        ],
+        "useWhen": [
+          "You collect robot logs and camera video in object storage and want scheduled, auditable dataset releases without custom Airflow operators.",
+          "You need corrupt or partial uploads kept aside for inspection instead of silently dropped.",
+          "You want training jobs to read a release only when it is complete: a reader that requires manifest.json never sees a half-published version.",
+          "You already run Airflow and want its S3 hook and remote task logs pointed at B2.",
+          "A local run over 332 one-minute captures (3.5 GB) in four scheduled cycles, with injected bad captures and a killed publish, released only complete versions and left every raw capture byte-identical."
+        ],
+        "avoidWhen": [
+          "Captures must be processed within seconds of arrival: a streaming system fits better.",
+          "You need branching and merging of dataset history: tools such as DVC or LakeFS fit better.",
+          "You need to detect content problems such as a frozen camera or sensor dropouts: validation is structural only.",
+          "Your own MCAP channels use other names than the defaults: captures without the listed topics are left out of a release until you set them.",
+          "You need a production Airflow deployment: standalone with SQLite and the Docker Compose file are for local evaluation.",
+          "A single file is 5 GB or larger: objects are copied with single-request CopyObject.",
+          "You need a supported product or a service-level agreement."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
+        }
+      }
     }
   ]
 }
