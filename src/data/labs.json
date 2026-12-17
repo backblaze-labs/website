@@ -115,6 +115,10 @@
     {
       "id": "java",
       "label": "Java"
+    },
+    {
+      "id": "rust",
+      "label": "Rust"
     }
   ],
   "integrations": [
@@ -7610,7 +7614,7 @@
         "ranged-download",
         "rust"
       ],
-      "languages": ["python"],
+      "languages": ["rust"],
       "url": "https://github.com/backblaze-b2-samples/b2-rust-high-throughput-transfer",
       "docs": "https://github.com/backblaze-b2-samples/b2-rust-high-throughput-transfer/blob/main/docs/walkthrough.md",
       "featured": false,
