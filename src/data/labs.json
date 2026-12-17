@@ -7594,6 +7594,108 @@
           "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
         }
       }
+    },
+    {
+      "id": "transformersjs-b2-model-hosting",
+      "title": "Transformers.js Model Hosting on B2",
+      "tagline": "Host pinned Transformers.js models on B2 and load them in Node and browsers.",
+      "description": "A TypeScript library and CLI that copy a pinned Hugging Face model revision to Backblaze B2 with a SHA-256 manifest, then point Transformers.js at the bucket with env.remoteHost and env.remotePathTemplate so Node and the browser load the ONNX model from B2, using the official @backblaze-labs/b2-sdk.",
+      "categories": ["ai-ml"],
+      "type": "sample",
+      "languages": ["typescript", "javascript"],
+      "url": "https://github.com/backblaze-b2-samples/transformersjs-b2-model-hosting",
+      "repo": "backblaze-b2-samples/transformersjs-b2-model-hosting",
+      "detail": {
+        "metaDescription": "Self-host Transformers.js ONNX models on Backblaze B2: upload a pinned Hugging Face revision with a SHA-256 manifest and load it in Node and the browser.",
+        "audience": "Developers shipping Transformers.js in a web or Node app who want to pin the exact model files it loads and serve them from their own Backblaze B2 bucket, next to their other assets, with checksums they can audit.",
+        "license": {
+          "name": "MIT",
+          "url": "https://github.com/backblaze-b2-samples/transformersjs-b2-model-hosting/blob/main/LICENSE"
+        },
+        "techStack": [
+          {
+            "name": "TypeScript + Node.js 22",
+            "role": "Library and the b2-model-hosting command-line tool"
+          },
+          {
+            "name": "@backblaze-labs/b2-sdk",
+            "role": "Every B2 operation: upload, download, listing, scoped download tokens and cleanup"
+          },
+          {
+            "name": "Transformers.js 4.3.2",
+            "role": "Loads the ONNX model from B2 through env.remoteHost and env.remotePathTemplate"
+          },
+          {
+            "name": "onnxruntime (Node) and WebAssembly or WebGPU (browser)",
+            "role": "CPU inference in Node; in-browser inference"
+          },
+          {
+            "name": "Xenova/all-MiniLM-L6-v2 (Apache-2.0)",
+            "role": "Default pinned sentence-embedding model, 8-bit ONNX weights, 23.9 MB"
+          },
+          {
+            "name": "Vitest",
+            "role": "Offline tests against the SDK's in-memory simulator, plus tests against a real bucket"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/transformersjs-b2-model-hosting-1.webp",
+            "width": 1200,
+            "height": 1320,
+            "alt": "Browser example after a run: model facts, a green status, four model files marked ok, and two 384-dimension embeddings with their cosine similarity.",
+            "caption": "The browser example loads the pinned revision from B2 with Transformers.js, hashes each downloaded file against the manifest and embeds the texts in the tab."
+          },
+          {
+            "src": "/screenshots/transformersjs-b2-model-hosting-2.webp",
+            "width": 1440,
+            "height": 730,
+            "alt": "Terminal output of b2-model-hosting upload and run --show-manifest: seven files uploaded, the model loaded from B2, two embeddings, and the manifest with a SHA-256 per file.",
+            "caption": "upload copies the pinned revision to B2 and writes the manifest last; run loads the model from B2 in Node, embeds two texts and prints the manifest."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/transformersjs-b2-model-hosting.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Pinned revision upload",
+            "description": "upload pins a Hub model to a commit, checks every file against the Hub's recorded hash, copies it to models/<model>/<revision>/ in B2 and writes a SHA-256 manifest last."
+          },
+          {
+            "title": "Transformers.js loads from B2",
+            "description": "Sets env.remoteHost and env.remotePathTemplate so Transformers.js downloads the ONNX model from your bucket in Node and in the browser, not from the Hub."
+          },
+          {
+            "title": "Private buckets with scoped tokens",
+            "description": "Gives Transformers.js a short-lived download token that can read only the one revision; a public bucket works through B2_PUBLIC_URL_BASE."
+          },
+          {
+            "title": "Verify and compare",
+            "description": "verify downloads every file back and checks it against the manifest; compare loads the same revision from B2 and from the Hub and checks the embeddings are bit-identical."
+          },
+          {
+            "title": "Browser example",
+            "description": "A local page loads the model from B2 with WebAssembly or WebGPU, hashes every full download against the manifest and stops on a mismatch."
+          }
+        ],
+        "useWhen": [
+          "You ship Transformers.js in a web or Node app and want to pin the exact model files it loads.",
+          "You want model files under your own storage, access rules and retention, next to your app's assets, with checksums you can audit.",
+          "You serve users who cannot reach the Hugging Face Hub, or must not break when the Hub changes or is down."
+        ],
+        "avoidWhen": [
+          "You are still picking a model: use the Hub directly until you pin one.",
+          "Python clients need the Hub's API, not only its files: a Hub-compatible mirror such as the b2-hf-model-mirror sample fits better.",
+          "You need models converted to ONNX, gated models, tasks other than sentence embeddings without code changes, a CDN setup or server-side GPU inference: these are out of scope."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Open an issue on the GitHub repository; there is no SLA."
+        }
+      }
     }
   ]
 }
