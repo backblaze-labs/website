@@ -1485,6 +1485,23 @@
       "preview": "https://www.home-assistant.io/images/default-social.png"
     },
     {
+      "id": "varve",
+      "title": "Varve",
+      "tagline": "See what a B2 bucket holds, by prefix, with size and estimated cost.",
+      "description": "Varve builds a local record of what a Backblaze B2 bucket holds: size by prefix, cost estimated at B2's list prices, and a note of what each prefix is for and who owns it. It is read-only and open source. Listing is done by Swath, Varve's lister, which was checked against B2's native API.",
+      "categories": ["developer-tools", "infra", "community"],
+      "type": "tool",
+      "languages": ["go"],
+      "tags": ["inventory", "storage-cost", "s3-compatible"],
+      "repo": null,
+      "source": "Varve",
+      "url": "https://varve.io/docs/guide/add-an-s3-compatible-bucket",
+      "site": "https://varve.io/",
+      "docs": "https://varve.io/swath/docs/measurements/provider-runs",
+      "icon": "server",
+      "featured": false
+    },
+    {
       "id": "rife-frame-interpolation-pipeline",
       "title": "Rife Frame Interpolation Pipeline",
       "tagline": "Self-hosted RIFE video frame interpolation pipeline: turn footage into smooth…",
