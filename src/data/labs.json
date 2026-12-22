@@ -7777,6 +7777,109 @@
           "support": "Use the repository issues to report problems with this sample, which has no service-level agreement."
         }
       }
+    },
+    {
+      "id": "mcap-b2-robot-log-archive",
+      "title": "MCAP Robot Log Archive",
+      "tagline": "Archive MCAP robot logs on B2 and read one topic back with ranged GETs.",
+      "description": "A Python CLI that archives multi-sensor MCAP robot recordings in Backblaze B2, indexes their topics in Parquet, finds the sessions that hold a topic in a time window, and reads just that topic back with ranged GET requests instead of downloading the whole log.",
+      "categories": ["data-pipelines", "ai-ml"],
+      "type": "sample",
+      "tags": [
+        "boto3",
+        "cloudstorage",
+        "mcap",
+        "object-storage",
+        "parquet",
+        "robotics",
+        "ros2",
+        "s3-compatible"
+      ],
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/mcap-b2-robot-log-archive",
+      "repo": "backblaze-b2-samples/mcap-b2-robot-log-archive",
+      "detail": {
+        "metaDescription": "Open source Python CLI that archives MCAP robot logs on Backblaze B2, indexes topics in Parquet and reads one topic with ranged GET requests.",
+        "audience": "Robotics and autonomy engineers who keep whole multi-sensor recordings for audit, replay or labelling but usually read only a few topics over a few seconds.",
+        "ctaLabel": "View on GitHub",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Python 3.11 to 3.13",
+            "role": "The b2-mcap-archive command-line tool"
+          },
+          {
+            "name": "boto3 + Backblaze B2",
+            "role": "S3-compatible multipart upload, ranged GETs and presigned links"
+          },
+          {
+            "name": "mcap",
+            "role": "Reading recording summaries, chunk indexes and messages"
+          },
+          {
+            "name": "pyarrow (Parquet)",
+            "role": "A small per-session topic and time-range index"
+          },
+          {
+            "name": "uv",
+            "role": "Installing the command from the repository"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/mcap-b2-robot-log-archive-1.webp",
+            "alt": "Terminal output of b2-mcap-archive demo: three recordings archived and verified, an index query, a one-second topic read fetching 1.47 MiB of a 44.66 MiB recording, then 0.13 MiB after re-chunking, and demo OK.",
+            "caption": "One demo run against B2: archive, query the index, read one topic with ranged GETs, re-chunk it and read it again.",
+            "width": 1300,
+            "height": 925
+          }
+        ],
+        "ogImage": {
+          "src": "/og/mcap-b2-robot-log-archive.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Archive whole recordings",
+            "description": "Uploads each MCAP recording to B2 with multipart upload, verifies it byte for byte and keeps it complete for later audit, replay or labelling."
+          },
+          {
+            "title": "Find the right session first",
+            "description": "Indexes every recording's topics and time ranges in Parquet, so a query finds the sessions that hold a topic in a time window without opening each recording."
+          },
+          {
+            "title": "Read one topic with ranged GETs",
+            "description": "Reads a recording's chunk index, then only the chunks a window needs, and prints a transfer report of bytes fetched, ranged GETs and messages read."
+          },
+          {
+            "title": "Re-chunk hot topics",
+            "description": "Writes a narrow topic file beside the recording for a topic you read often; later reads use it automatically while the full recording stays."
+          },
+          {
+            "title": "Share and clean up",
+            "description": "Writes a presigned link for viewers that accept a URL to a private file, and deletes every version of exactly the keys a manifest recorded."
+          }
+        ],
+        "useWhen": [
+          "You keep whole recordings and mostly read a few topics over a few seconds, such as a lidar sweep before an incident or a CAN trace around a fault.",
+          "Your recordings are MCAP files with a summary and chunk index, with several topics interleaved.",
+          "You want to find the right session across many robots without opening each recording."
+        ],
+        "avoidWhen": [
+          "You read most of every recording: downloading it whole is simpler.",
+          "Your logs are not MCAP or are unindexed ROS 2 .db3 bags; convert them first.",
+          "You need low-latency reads, since each ranged GET is a network round trip, or you need to query message contents rather than topics and time ranges.",
+          "You want to offload whole ROS 2 recordings from a robot as they finish: see rosbag2-cloud-offload."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Report problems in the repository's GitHub issues; there is no SLA."
+        }
+      }
     }
   ]
 }
