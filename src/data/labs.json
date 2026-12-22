@@ -7785,6 +7785,16 @@
       "description": "A Python CLI that archives multi-sensor MCAP robot recordings in Backblaze B2, indexes their topics in Parquet, finds the sessions that hold a topic in a time window, and reads just that topic back with ranged GET requests instead of downloading the whole log.",
       "categories": ["data-pipelines", "ai-ml"],
       "type": "sample",
+      "tags": [
+        "boto3",
+        "cloudstorage",
+        "mcap",
+        "object-storage",
+        "parquet",
+        "robotics",
+        "ros2",
+        "s3-compatible"
+      ],
       "languages": ["python"],
       "url": "https://github.com/backblaze-b2-samples/mcap-b2-robot-log-archive",
       "repo": "backblaze-b2-samples/mcap-b2-robot-log-archive",
