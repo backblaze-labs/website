@@ -6343,106 +6343,80 @@
     {
       "id": "litdata-small-file-packing",
       "title": "LitData Small File Packing",
-      "tagline": "Pack millions of small sensor files into LitData chunks on B2 and stream them.",
-      "description": "Pack millions of small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2 (S3-compatible API), then stream shuffled batches into PyTorch training on CUDA, MPS or CPU. FastAPI and Next.js sample app with random item access and a benchmark of packed reads against one request per file.",
-      "categories": ["ai-ml"],
+      "tagline": "Pack folders of small files into LitData chunks on B2 and stream them.",
+      "description": "Python CLI that packs any folder of small files into LitData chunks on Backblaze B2 (S3-compatible API) and streams them into PyTorch training. Includes a BridgeData V2 robotics example and a measured comparison with reading one object per file.",
+      "categories": ["ai-ml", "data-pipelines"],
       "type": "sample",
       "tags": [
         "backblaze-b2",
+        "cloudstorage",
         "litdata",
+        "machine-learning",
         "pytorch",
+        "robotics",
+        "s3-compatible",
+        "sample-app",
         "small-files",
         "streaming-dataset",
-        "robotics",
-        "lidar",
-        "sensor-data"
+        "dataset-optimization",
+        "ml-training",
+        "python",
+        "bridgedata",
+        "cli"
       ],
-      "languages": ["python", "typescript"],
+      "languages": ["python"],
       "url": "https://github.com/backblaze-b2-samples/litdata-small-file-packing",
       "repo": "backblaze-b2-samples/litdata-small-file-packing",
       "detail": {
-        "metaDescription": "Pack small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2, then stream shuffled batches into PyTorch training on any host.",
-        "audience": "Developers and AI coding agents whose training data is many small objects in S3-compatible storage and who want to see what packing does before changing their pipeline.",
+        "metaDescription": "Python CLI that packs folders of small files into LitData chunks on Backblaze B2 and streams them into PyTorch training, with a BridgeData V2 robotics example.",
+        "audience": "Python developers and AI coding agents whose training code reads many small files across repeated passes and can use a LitData loader.",
         "license": {
           "name": "MIT",
           "url": "https://opensource.org/license/mit"
         },
         "techStack": [
           {
+            "name": "Python 3.12 + uv",
+            "role": "Installable b2-dataset-chunks command and a reusable Python library"
+          },
+          {
             "name": "LitData 0.2.76",
-            "role": "optimize packs files into chunks; StreamingDataset and StreamingDataLoader read them"
+            "role": "Packs items into chunks and streams them back"
           },
           {
             "name": "PyTorch",
-            "role": "Small model trained from streamed batches on CUDA, Apple MPS or CPU"
-          },
-          {
-            "name": "FastAPI + Pydantic v2",
-            "role": "Layered Python API, background jobs and run reports"
+            "role": "Reads streamed batches and trains the short BridgeData example model"
           },
           {
             "name": "boto3 + Backblaze B2",
-            "role": "S3-compatible storage for raw files, packed versions and reports"
-          },
-          {
-            "name": "Next.js 16 + React 19",
-            "role": "Dashboard, datasets, chunk explorer and run pages"
-          },
-          {
-            "name": "Tailwind v4 + shadcn/ui + Recharts",
-            "role": "Interface primitives and loss and throughput charts"
+            "role": "S3-compatible storage for raw files, packed versions and run reports"
           },
           {
             "name": "NumPy + Pillow",
-            "role": "Synthetic lidar sweeps and camera frames"
-          },
-          {
-            "name": "pnpm workspaces",
-            "role": "TypeScript and Python monorepo workflow"
+            "role": "Prepare step data and decode camera images in the BridgeData example"
           }
         ],
         "screenshots": [
           {
             "src": "/screenshots/litdata-small-file-packing-1.webp",
             "width": 1600,
-            "height": 1000,
-            "alt": "Dashboard with dataset totals, throughput, read comparison and the latest training loss",
-            "caption": "Dataset, item and chunk totals, the latest throughput and packed-vs-per-file read time, the latest loss curve and recent runs."
+            "height": 840,
+            "alt": "Terminal output of b2-dataset-chunks pack for the BridgeData V2 example. It stages 17,224 files (303,882,591 bytes), builds and verifies 6,039 items, uploads 21 chunks, and reports packed version v1 with 303,828,172 packed bytes. Notes mark omitted progress lines.",
+            "caption": "Packing the BridgeData V2 example: 17,224 small files become 6,039 verified items in 21 chunks. Progress lines are omitted and the B2 prefix is a placeholder."
           },
           {
             "src": "/screenshots/litdata-small-file-packing-2.webp",
             "width": 1600,
-            "height": 2231,
-            "alt": "Datasets list with source, item count, versions and status",
-            "caption": "Every sensor corpus in the bucket with its source, item count, packed versions and status."
+            "height": 840,
+            "alt": "Bar chart titled 17,224 raw reads become 62 packed reads. It compares HTTP data-read requests for the same 6,039 BridgeData V2 robot steps: raw files, 17,224 objects, need 17,224 requests, and the packed version, 21 chunks and an index, needs 62. A note says counts were measured on the client in one run, include retries, and exclude listing, manifest and report requests.",
+            "caption": "Data-read requests for the same 6,039 robot steps, raw and packed, measured on the client with retries included."
           },
           {
             "src": "/screenshots/litdata-small-file-packing-3.webp",
             "width": 1600,
-            "height": 2389,
-            "alt": "Dataset detail with versions, chunk explorer and an item read through StreamingDataset",
-            "caption": "Packed versions, the chunk explorer, and the item inspector reading one camera frame, lidar sweep and telemetry record by position with a checksum check."
-          },
-          {
-            "src": "/screenshots/litdata-small-file-packing-4.webp",
-            "width": 1600,
-            "height": 3243,
-            "alt": "Runs list with kind, device, throughput and final loss",
-            "caption": "Every training and read-comparison run with its device, throughput and final loss."
-          },
-          {
-            "src": "/screenshots/litdata-small-file-packing-5.webp",
-            "width": 1600,
-            "height": 1000,
-            "alt": "Training run report with exactly-once check and loss curve",
-            "caption": "Throughput, the exactly-once check and the loss curve of a model trained by streaming batches from B2."
-          },
-          {
-            "src": "/screenshots/litdata-small-file-packing-6.webp",
-            "width": 1600,
-            "height": 1074,
-            "alt": "Benchmark run comparing packed LitData reads with one GET per file",
-            "caption": "A cold packed epoch against one GET per raw file on the same 2,000 items, with request counts and read times."
+            "height": 840,
+            "alt": "Left: terminal output of b2-dataset-chunks inspect for item 0 of 6,039, listing selected fields such as image_0 (37,842 bytes), camera_mask 7, the instruction 'put small spoon from basket to tray' and step 0, then 4 exported files. Right: the exported camera frame, showing a robot gripper above a white basket of cutlery beside a black cutlery tray, credited to BridgeData V2, CC BY 4.0.",
+            "caption": "One packed robot step and the camera image exported from it. Some fields are omitted and the B2 prefix is a placeholder. Camera frame: BridgeData V2, CC BY 4.0."
           }
         ],
         "ogImage": {
@@ -6452,45 +6426,51 @@
         },
         "capabilities": [
           {
-            "title": "Generate and pack datasets",
-            "description": "Generate a labeled synthetic corpus of camera, lidar and telemetry files, or point at an existing raw prefix, and pack it with LitData optimize into versioned chunks plus index.json."
+            "title": "Pack any folder",
+            "description": "Pack a local folder, a raw upload or files under an existing prefix in the configured bucket. Any file type works, and each file keeps its relative path and bytes by default."
           },
           {
-            "title": "Chunk explorer",
-            "description": "Browse one dataset version's chunks, its index and the raw files they were packed from."
+            "title": "Build your own items",
+            "description": "Group files by name or folder and add a Python item function to pair files, add labels or define the fields that training code receives."
           },
           {
-            "title": "Item inspector",
-            "description": "Read the item at any position through StreamingDataset random access, fetching only that item's bytes with ranged GETs and checking its checksum against the raw manifest."
+            "title": "Verified versions",
+            "description": "Every packed item is checked before a version is published. Interrupted versions stay hidden from readers, and the list command shows how to remove them."
           },
           {
-            "title": "Streaming training",
-            "description": "Stream shuffled batches with StreamingDataLoader into a small PyTorch model on CUDA, Apple MPS or CPU."
+            "title": "Inspect and export",
+            "description": "Read one item by position, list its fields and sizes, and export its files to open locally."
           },
           {
-            "title": "Read comparison",
-            "description": "Time a cold packed epoch against one GET per raw file on the same items, with request counts and bytes read."
+            "title": "Stream into PyTorch",
+            "description": "Open a packed version from training code with one Python function, then shuffle it or split it into subsets."
           },
           {
-            "title": "Run reports",
-            "description": "Each run stores counts, timings, the loss curve, a checkpoint and an exactly-once check in the bucket."
+            "title": "Measure the reads",
+            "description": "Compare a cold packed read with one request per raw file. For 6,039 BridgeData V2 robot steps, the packed version needed 62 data-read requests and the raw files needed 17,224."
           },
           {
-            "title": "Same code on any host",
-            "description": "A CLI drives the same service layer from a terminal, so a GPU VM can train from a dataset packed on a laptop, and its runs show up in the web UI."
+            "title": "BridgeData V2 walkthrough",
+            "description": "Fetch three official shards, prepare robot camera images and step metadata, pack them and train a small PyTorch model from B2."
+          },
+          {
+            "title": "Scoped cleanup",
+            "description": "Preview and confirm deletion of the B2 objects the sample owns for one dataset, version or run. External source files stay in place."
           }
         ],
         "useWhen": [
-          "Your training data is many small files in S3-compatible storage and per-request overhead dominates each epoch.",
-          "You want to pack a corpus once and stream the same dataset version from B2 to any host, with no copy step or shared filesystem.",
-          "You need random access to individual items as well as shuffled streaming for training.",
-          "You want a readable end-to-end reference: generator, packer, loader, model and reports, plus a CLI that runs the same code on a laptop or a GPU VM."
+          "Your training code reads many small files across repeated passes and can use a LitData loader.",
+          "You want to pack a dataset once and let other training processes read the same version from B2 on demand.",
+          "Your data is in a local folder or already in B2, and you want the original files left in place.",
+          "You want to work without a GPU: the CLI and the small text example run on CPU. GPU training is optional, and the BridgeData trainer selects CUDA or Apple MPS when available."
         ],
         "avoidWhen": [
-          "You need a training framework, distributed training, hyperparameter tuning or convergence guarantees.",
-          "You need a hosted service, user accounts or authentication without further engineering.",
-          "You already standardize on WebDataset tar shards: see the WebDataset streaming PyTorch training sample instead.",
-          "You need a supported product or a service-level agreement."
+          "You have no local disk to spare: packing stages the inputs and verifies the packed copy locally, so it needs space for both.",
+          "Several processes must write the same dataset at once: use one writer per dataset.",
+          "You need a chunk cache that persists between runs: the cache is temporary, so a new training run downloads the chunks it needs again.",
+          "You need a robot policy or a model benchmark: the BridgeData model is a short demo that shows the data path.",
+          "Your files already suit efficient sequential reads, or you need independent access by object key: measure first, or keep the raw files.",
+          "You already standardize on WebDataset tar shards: see the WebDataset streaming PyTorch training sample instead."
         ],
         "maturity": {
           "status": "Sample · unsupported",
