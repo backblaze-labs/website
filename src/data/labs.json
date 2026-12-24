@@ -6344,7 +6344,7 @@
       "id": "litdata-small-file-packing",
       "title": "LitData Small File Packing",
       "tagline": "Pack folders of small files into LitData chunks on B2 and stream them.",
-      "description": "Python CLI that packs any folder of small files into LitData chunks on Backblaze B2 (S3-compatible API) and streams them into PyTorch training. Includes a BridgeData V2 robotics example and a measured comparison with reading one object per file.",
+      "description": "Python CLI that packs any folder of small files into LitData chunks on Backblaze B2 (S3-compatible API) and streams them into PyTorch training. Includes a BridgeData V2 robotics example that compares a training epoch on packed chunks with one on individual files.",
       "categories": ["ai-ml", "data-pipelines"],
       "type": "sample",
       "tags": [
@@ -6380,12 +6380,12 @@
             "role": "Installable b2-dataset-chunks command and a reusable Python library"
           },
           {
-            "name": "LitData 0.2.76",
-            "role": "Packs items into chunks and streams them back"
+            "name": "LitData",
+            "role": "Packs items into chunks and streams them back through a cache with a size limit"
           },
           {
             "name": "PyTorch",
-            "role": "Reads streamed batches and trains the short BridgeData example model"
+            "role": "Reads streamed batches and trains the BridgeData example model"
           },
           {
             "name": "boto3 + Backblaze B2",
@@ -6402,14 +6402,14 @@
             "width": 1600,
             "height": 840,
             "alt": "Terminal output of b2-dataset-chunks pack for the BridgeData V2 example. It stages 17,224 files (303,882,591 bytes), builds and verifies 6,039 items, uploads 21 chunks, and reports packed version v1 with 303,828,172 packed bytes. Notes mark omitted progress lines.",
-            "caption": "Packing the BridgeData V2 example: 17,224 small files become 6,039 verified items in 21 chunks. Progress lines are omitted and the B2 prefix is a placeholder."
+            "caption": "Packing three BridgeData V2 shards: 17,224 small files become 6,039 verified items in 21 chunks. Progress lines are omitted and the B2 prefix is a placeholder."
           },
           {
             "src": "/screenshots/litdata-small-file-packing-2.webp",
             "width": 1600,
             "height": 840,
             "alt": "Bar chart titled 17,224 raw reads become 62 packed reads. It compares HTTP data-read requests for the same 6,039 BridgeData V2 robot steps: raw files, 17,224 objects, need 17,224 requests, and the packed version, 21 chunks and an index, needs 62. A note says counts were measured on the client in one run, include retries, and exclude listing, manifest and report requests.",
-            "caption": "Data-read requests for the same 6,039 robot steps, raw and packed, measured on the client with retries included."
+            "caption": "Data-read requests for 6,039 robot steps from three shards, raw and packed, measured from a laptop with retries included. The GPU reference run used a larger set of 23,718 steps."
           },
           {
             "src": "/screenshots/litdata-small-file-packing-3.webp",
@@ -6446,12 +6446,16 @@
             "description": "Open a packed version from training code with one Python function, then shuffle it or split it into subsets."
           },
           {
-            "title": "Measure the reads",
-            "description": "Compare a cold packed read with one request per raw file. For 6,039 BridgeData V2 robot steps, the packed version needed 62 data-read requests and the raw files needed 17,224."
+            "title": "Compare loading",
+            "description": "The benchmark command loads the same items from chunks and from individual files. In the reference run on a VM with one NVIDIA GPU, loading 23,718 BridgeData V2 robot steps without decoding images took 8.1 s from 81 packed objects and 126.9 s from 68,650 raw files, about 16 times faster in this run."
+          },
+          {
+            "title": "Compare a training epoch",
+            "description": "The BridgeData example's compare step trains one epoch from each source. In the same reference run, it took 42.7 s from chunks and 132.5 s from individual files, 3.1 times faster in this run, with packed disk use capped at 512 MB for a 1.24 GB dataset. Figures are medians of three runs and vary with the network, machine, data and account. The method is in docs/evidence.md in the repository."
           },
           {
             "title": "BridgeData V2 walkthrough",
-            "description": "Fetch three official shards, prepare robot camera images and step metadata, pack them and train a small PyTorch model from B2."
+            "description": "Fetch official shards, prepare robot camera images and step metadata, pack them, compare loading and one training epoch, and train a PyTorch model from B2."
           },
           {
             "title": "Scoped cleanup",
@@ -6460,6 +6464,7 @@
         ],
         "useWhen": [
           "Your training code reads many small files across repeated passes and can use a LitData loader.",
+          "Your dataset does not fit on the training machine's disk, or you want to avoid copying it to every machine: LitData streams chunks through a cache with a size limit.",
           "You want to pack a dataset once and let other training processes read the same version from B2 on demand.",
           "Your data is in a local folder or already in B2, and you want the original files left in place.",
           "You want to work without a GPU: the CLI and the small text example run on CPU. GPU training is optional, and the BridgeData trainer selects CUDA or Apple MPS when available."
