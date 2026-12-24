@@ -7880,6 +7880,129 @@
           "support": "Report problems in the repository's GitHub issues; there is no SLA."
         }
       }
+    },
+    {
+      "id": "ray-data-b2-batch-inference",
+      "title": "Ray Data Batch Inference on B2 Video",
+      "tagline": "Label video in B2 with Ray Data, OpenCLIP and RT-DETR",
+      "description": "A Python CLI that labels captured video stored in Backblaze B2 with Ray Data batch inference: PyAV decoding inside map_batches, OpenCLIP zero-shot clip tags and RT-DETR keyframe boxes, resumable partitioned Parquet labels with a throughput report, and versioned, checksum-verified releases delivered to a separate recipient bucket through a scoped key.",
+      "categories": ["ai-ml", "data-pipelines"],
+      "type": "sample",
+      "languages": ["python"],
+      "url": "https://github.com/backblaze-b2-samples/ray-data-b2-batch-inference",
+      "tags": [
+        "backblaze-b2",
+        "ray",
+        "ray-data",
+        "batch-inference",
+        "video-labeling",
+        "openclip",
+        "rt-detr",
+        "parquet",
+        "pyav",
+        "hevc"
+      ],
+      "repo": "backblaze-b2-samples/ray-data-b2-batch-inference",
+      "detail": {
+        "metaDescription": "Label video stored in Backblaze B2 with Ray Data batch inference: OpenCLIP clip tags, RT-DETR keyframe boxes, resumable Parquet labels and verified delivery.",
+        "audience": "ML and data engineers who keep recorded video (driving, robotics, inspection) in S3-compatible object storage and want first-pass tags and boxes as Parquet from a laptop CPU, a GPU machine or a Ray cluster, plus teams that deliver labeled datasets into a customer's own bucket.",
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        },
+        "techStack": [
+          {
+            "name": "Ray Data 2.61",
+            "role": "Reads clips from B2 and runs CPU decoding and GPU or CPU labeling as map_batches stages, locally or on a multi-node cluster"
+          },
+          {
+            "name": "PyArrow S3FileSystem + boto3",
+            "role": "S3-compatible access to Backblaze B2 for clips, Parquet labels, releases, receipts and delivery"
+          },
+          {
+            "name": "PyAV",
+            "role": "Decodes H.264 and HEVC clips, including raw HEVC streams, in memory inside each batch"
+          },
+          {
+            "name": "OpenCLIP ViT-B-32",
+            "role": "Zero-shot clip tags from a configurable vocabulary and prompt"
+          },
+          {
+            "name": "RT-DETR (Transformers)",
+            "role": "COCO object boxes on sampled keyframes"
+          },
+          {
+            "name": "Python 3.12 + uv",
+            "role": "The b2-video-labels command line for demo, upload, label, show, release, deliver and cleanup"
+          },
+          {
+            "name": "Backblaze B2 (S3-compatible API)",
+            "role": "A source bucket for footage, labels and releases, and a separate recipient bucket reached only by a scoped delivery key"
+          }
+        ],
+        "screenshots": [
+          {
+            "src": "/screenshots/ray-data-b2-batch-inference-1.webp",
+            "width": 1600,
+            "height": 876,
+            "alt": "Terminal output of b2-video-labels demo: tags and box counts for six H.264 and HEVC dashcam clips, a delivery receipt with matching SHA-256 and the delivery key denied on the source bucket, and a throughput report.",
+            "caption": "The demo on a laptop CPU: six clips tagged and boxed, release demo v1 delivered and read back, and the run's throughput report."
+          }
+        ],
+        "ogImage": {
+          "src": "/og/ray-data-b2-batch-inference.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "capabilities": [
+          {
+            "title": "Video read in place from B2",
+            "description": "Ray Data reads clips under capture/<collection>/<date>/ through PyArrow's S3 filesystem, so footage is never copied to local disk first."
+          },
+          {
+            "title": "Decoding inside map_batches",
+            "description": "PyAV decodes H.264, HEVC and raw HEVC streams in memory and samples keyframes; an undecodable clip is recorded with status error instead of failing the job."
+          },
+          {
+            "title": "Clip tags and keyframe boxes",
+            "description": "OpenCLIP tags each clip from a vocabulary you can replace (--tags, --prompt); RT-DETR boxes the 80 COCO classes on sampled keyframes."
+          },
+          {
+            "title": "Resumable Parquet labels",
+            "description": "One row per clip under labels/<run-id>/, partitioned by collection and date. An interrupted run resumes with --run-id and labels only the missing clips."
+          },
+          {
+            "title": "Throughput report",
+            "description": "Each attempt records clips per second, bytes read, nodes, labelers and per-GPU utilization in _report.json next to the labels."
+          },
+          {
+            "title": "Verified, versioned delivery",
+            "description": "release writes releases/<name>/v<n>/ with the manifest last; deliver copies it to a recipient bucket with a scoped key, reads every file back by SHA-256 and refuses a key that can reach the source bucket."
+          },
+          {
+            "title": "Laptop, GPU host or cluster",
+            "description": "The same command runs on a laptop CPU, one GPU machine or a multi-node Ray cluster, with a GPU VM setup script and cluster guide."
+          }
+        ],
+        "useWhen": [
+          "You have recorded video in object storage and want first-pass tags and boxes as Parquet without copying the footage locally.",
+          "You want one labeling job that runs on a laptop CPU, a GPU machine or a Ray cluster, with measured throughput per run.",
+          "You share or sell labeled datasets and need versioned, checksum-verified delivery into a recipient's bucket through a key that cannot read your source data.",
+          "Long jobs get interrupted: resume picks up the missing clips and checks every clip appears exactly once.",
+          "On a host with two NVIDIA A16 GPUs it labeled 64 one-minute dashcam segments (2.4 GB) in about 97 seconds of labeling time."
+        ],
+        "avoidWhen": [
+          "You need human annotation review of the labels: this sample writes model labels only.",
+          "You need model training or fine-tuning, real-time or streaming inference, or pose and tracking: see mmpose-video-keypoint-extraction, yolo11-batch-detection-pipeline and bytetrack-dataset-builder.",
+          "Tags must be domain-accurate out of the box: they are zero-shot from a fixed vocabulary, so check them on your footage.",
+          "Clips are hours long: each clip is decoded in memory on one worker, so split long recordings first.",
+          "The recipient bucket is in another region than the source bucket."
+        ],
+        "maturity": {
+          "status": "Sample · unsupported",
+          "support": "Questions and bugs go to the repository's GitHub issues; this is an unsupported sample with no SLA."
+        }
+      }
     }
   ]
 }
