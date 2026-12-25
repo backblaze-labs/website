@@ -29,11 +29,11 @@
     "forks": 1,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 5,
+    "openIssues": 6,
     "stars": 3,
-    "updated": "2026-11-21T05:58:56Z",
+    "updated": "2026-12-10T05:59:09Z",
     "repo": "backblaze-b2-samples/agentic-rag-vector-starter-kit",
-    "fetchedAt": "2026-11-21T07:04:40.007Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "ai-audiobook-generator": {
     "archived": false,
@@ -42,10 +42,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 6,
-    "stars": 1,
+    "stars": 2,
     "updated": "2026-11-18T10:56:28Z",
     "repo": "backblaze-b2-samples/ai-audiobook-generator",
-    "fetchedAt": "2026-11-19T07:05:35.523Z"
+    "fetchedAt": "2026-12-25T07:04:30.286Z"
   },
   "ai-avatar-video-generator": {
     "archived": false,
@@ -139,9 +139,9 @@
     "license": "MIT",
     "openIssues": 4,
     "stars": 19,
-    "updated": "2026-11-30T15:28:44Z",
+    "updated": "2026-12-10T21:19:38Z",
     "repo": "backblaze-labs/ai-saas-starter-kit",
-    "fetchedAt": "2026-12-01T07:12:10.982Z"
+    "fetchedAt": "2026-12-25T07:04:30.278Z"
   },
   "ai-shorts-generator": {
     "archived": false,
@@ -167,6 +167,18 @@
     "repo": "backblaze-b2-samples/ai-sticker-pack-generator",
     "fetchedAt": "2026-11-21T07:04:40.006Z"
   },
+  "ai-video-dubbing-voice-clone-lip-sync": {
+    "archived": false,
+    "description": "Open source AI video dubbing sample: transcribe, translate, clone a consented voice and lip-sync a video into multiple languages with open models on one GPU (Whisper, MADLAD-400, OpenVoice V2, MeloTTS, TBDub V1.1 Student; MuseTalk optional). Every stage output, language variant and consent record is kept in Backblaze B2 via the S3 API",
+    "forks": 0,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "openIssues": 20,
+    "stars": 0,
+    "updated": "2026-12-22T02:47:43Z",
+    "repo": "backblaze-b2-samples/ai-video-dubbing-voice-clone-lip-sync",
+    "fetchedAt": "2026-12-25T07:04:30.955Z"
+  },
   "ai-video-upscaler-restore": {
     "archived": false,
     "description": "AI video & image upscaler and restorer: run Real-ESRGAN 4×/8× super-resolution and optional GFPGAN face restoration locally, storing degraded sources and restored outputs side by side on Backblaze B2. Next.js + FastAPI sample app with a before/after browser and no database — the B2 bucket is the system of record.",
@@ -191,17 +203,29 @@
     "repo": "backblaze-labs/aider-b2-backup",
     "fetchedAt": "2026-10-19T07:24:11.153Z"
   },
+  "airflow-b2-capture-curation": {
+    "archived": false,
+    "description": "Apache Airflow DAG that curates robot MCAP logs and camera video in Backblaze B2 into versioned training-dataset releases: quarantine, FFmpeg and MCAP transforms, manifest-gated publish, S3 remote task logs.",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-17T18:43:39Z",
+    "repo": "backblaze-b2-samples/airflow-b2-capture-curation",
+    "fetchedAt": "2026-12-25T07:04:31.007Z"
+  },
   "aistore-b2-cosmos-video-curation": {
     "archived": false,
     "description": "Curate video datasets with NVIDIA NeMo Curator and Cosmos-Embed1, reading source videos from Backblaze B2 through an NVIDIA AIStore cache and publishing checksum-verified clips and embeddings back to B2.",
     "forks": 0,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 9,
-    "stars": 1,
-    "updated": "2026-12-07T14:46:08Z",
+    "openIssues": 7,
+    "stars": 2,
+    "updated": "2026-12-21T14:45:57Z",
     "repo": "backblaze-b2-samples/aistore-b2-cosmos-video-curation",
-    "fetchedAt": "2026-12-08T07:04:54.000Z"
+    "fetchedAt": "2026-12-25T07:04:30.743Z"
   },
   "aistore-b2-gr00t-robotics-training": {
     "archived": false,
@@ -209,11 +233,11 @@
     "forks": 0,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 7,
-    "stars": 2,
-    "updated": "2026-12-07T20:35:36Z",
+    "openIssues": 6,
+    "stars": 3,
+    "updated": "2026-12-21T20:46:59Z",
     "repo": "backblaze-b2-samples/aistore-b2-gr00t-robotics-training",
-    "fetchedAt": "2026-12-08T07:04:53.924Z"
+    "fetchedAt": "2026-12-25T07:04:30.907Z"
   },
   "albumentations-dataset-augmentation": {
     "archived": false,
@@ -233,11 +257,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 14,
     "stars": 0,
-    "updated": "2026-12-01T22:48:13Z",
+    "updated": "2026-12-11T06:27:35Z",
     "repo": "backblaze-b2-samples/anomalib-defect-inspection-archive",
-    "fetchedAt": "2026-12-02T07:11:28.227Z"
+    "fetchedAt": "2026-12-25T07:04:30.891Z"
   },
   "arxiv-insight-briefs-nvidia-nemotron": {
     "archived": false,
@@ -266,50 +290,50 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 81,
+    "forks": 84,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 10,
-    "stars": 17,
+    "openIssues": 22,
+    "stars": 21,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-audio-generation": {
     "archived": false,
     "description": "A curated list of AI audio generation APIs, SDKs, and tools including text-to-speech, speech synthesis, music generation, voice cloning, sound design, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building audio applications.",
-    "forks": 16,
+    "forks": 22,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 4,
+    "openIssues": 9,
     "stars": 14,
     "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-12-08T07:04:53.370Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-image-generation": {
     "archived": false,
     "description": "A curated list of AI image generation APIs, SDKs, and tools including text-to-image, image editing, diffusion models, generative art systems, and multimodal AI platforms. Covers commercial services, open source models with APIs, and scalable infrastructure for developers building visual applications.",
-    "forks": 31,
+    "forks": 34,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 6,
-    "stars": 10,
+    "openIssues": 12,
+    "stars": 12,
     "updated": "2026-12-01T03:41:58Z",
     "repo": "backblaze-labs/awesome-image-generation",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-ml-data-pipelines": {
     "archived": false,
     "description": "A curated list of ML data pipeline tools: dataset versioning, labeling, feature stores, workflow orchestration, data loaders, and storage infrastructure for training and inference.",
-    "forks": 1,
+    "forks": 0,
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 0,
     "stars": 2,
     "updated": "2026-12-01T03:42:05Z",
     "repo": "backblaze-labs/awesome-ml-data-pipelines",
-    "fetchedAt": "2026-12-01T07:12:11.011Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-multimodal-data": {
     "archived": false,
@@ -318,10 +342,10 @@
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 0,
-    "stars": 3,
+    "stars": 4,
     "updated": "2026-12-01T03:42:11Z",
     "repo": "backblaze-labs/awesome-multimodal-data",
-    "fetchedAt": "2026-12-01T07:12:11.011Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-physical-ai": {
     "archived": false,
@@ -330,22 +354,22 @@
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 0,
-    "stars": 7,
+    "stars": 9,
     "updated": "2026-12-01T03:42:51Z",
     "repo": "backblaze-labs/awesome-physical-ai",
-    "fetchedAt": "2026-12-01T07:12:11.010Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 79,
+    "forks": 89,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 9,
-    "stars": 47,
+    "openIssues": 23,
+    "stars": 48,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "b2-action": {
     "archived": false,
@@ -353,23 +377,23 @@
     "forks": 3,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 71,
+    "openIssues": 77,
     "stars": 9,
-    "updated": "2026-12-07T23:35:42Z",
+    "updated": "2026-12-23T19:59:16Z",
     "repo": "backblaze-labs/b2-action",
-    "fetchedAt": "2026-12-08T07:04:53.370Z"
+    "fetchedAt": "2026-12-25T07:04:30.291Z"
   },
   "b2-mcp": {
     "archived": false,
     "description": "MCP server for Backblaze B2 Cloud Storage: a focused, safe 40-tool surface (17 native B2 SDK, 19 S3 data-plane, 4 analytics) for any MCP-compatible AI client, currently incubating in Backblaze-Labs",
-    "forks": 8,
+    "forks": 9,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 59,
-    "stars": 50,
-    "updated": "2026-12-07T17:24:14Z",
+    "openIssues": 58,
+    "stars": 52,
+    "updated": "2026-12-23T20:06:07Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-12-08T07:04:53.392Z"
+    "fetchedAt": "2026-12-25T07:04:30.673Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -425,11 +449,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 30,
+    "openIssues": 31,
     "stars": 0,
-    "updated": "2026-11-30T15:28:30Z",
+    "updated": "2026-12-11T02:57:34Z",
     "repo": "backblaze-b2-samples/carla-sensor-data-lake",
-    "fetchedAt": "2026-12-01T07:12:11.509Z"
+    "fetchedAt": "2026-12-25T07:04:30.856Z"
   },
   "clam-wsi-feature-extraction": {
     "archived": false,
@@ -450,10 +474,10 @@
     "lang": "Python",
     "license": "MIT",
     "openIssues": 4,
-    "stars": 45,
+    "stars": 46,
     "updated": "2026-11-28T02:34:19Z",
     "repo": "backblaze-labs/claude-skill-b2-cloud-storage",
-    "fetchedAt": "2026-12-08T07:04:53.370Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "clay-geospatial-embeddings": {
     "archived": false,
@@ -461,11 +485,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 27,
+    "openIssues": 28,
     "stars": 0,
-    "updated": "2026-11-30T15:29:23Z",
+    "updated": "2026-12-11T04:40:09Z",
     "repo": "backblaze-b2-samples/clay-geospatial-embeddings",
-    "fetchedAt": "2026-12-01T07:12:11.466Z"
+    "fetchedAt": "2026-12-25T07:04:30.735Z"
   },
   "cline-b2-backup": {
     "archived": false,
@@ -587,17 +611,29 @@
     "repo": "backblaze-labs/continue-b2-backup",
     "fetchedAt": "2026-09-11T07:08:06.840Z"
   },
+  "cosmos-transfer-synthetic-robot-data": {
+    "archived": false,
+    "description": "Generate synthetic robot training video with NVIDIA Cosmos-Transfer2.5 and publish it to Backblaze B2 as immutable, checksummed dataset releases, with every clip traced back to its real capture, control video and seed. FastAPI + Next.js sample app",
+    "forks": 0,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "openIssues": 10,
+    "stars": 0,
+    "updated": "2026-12-16T16:21:03Z",
+    "repo": "backblaze-b2-samples/cosmos-transfer-synthetic-robot-data",
+    "fetchedAt": "2026-12-25T07:04:30.889Z"
+  },
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4094,
+    "forks": 4112,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 610,
-    "stars": 17272,
-    "updated": "2026-12-09T06:33:29Z",
+    "openIssues": 620,
+    "stars": 17354,
+    "updated": "2026-12-24T18:50:45Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "data-encryption": {
     "archived": false,
@@ -641,11 +677,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 17,
+    "openIssues": 18,
     "stars": 0,
-    "updated": "2026-11-30T15:28:24Z",
+    "updated": "2026-12-11T05:50:19Z",
     "repo": "backblaze-b2-samples/ddcolor-photo-colorization",
-    "fetchedAt": "2026-12-01T07:12:11.547Z"
+    "fetchedAt": "2026-12-25T07:04:30.859Z"
   },
   "deep-research-agent-app": {
     "archived": false,
@@ -670,6 +706,18 @@
     "updated": "2026-11-30T15:27:12Z",
     "repo": "backblaze-b2-samples/deepfilternet-batch-speech-enhancement",
     "fetchedAt": "2026-12-01T07:12:10.982Z"
+  },
+  "deface-b2-video-anonymization": {
+    "archived": false,
+    "description": "Blur faces in video with deface on CPU and Backblaze B2: batch anonymization with scoped keys, JSONL reports and presigned release links.",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-11T19:29:17Z",
+    "repo": "backblaze-b2-samples/deface-b2-video-anonymization",
+    "fetchedAt": "2026-12-25T07:04:30.989Z"
   },
   "dejavu-audio-dedup": {
     "archived": false,
@@ -725,11 +773,23 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
+    "openIssues": 12,
     "stars": 0,
-    "updated": "2026-12-01T22:48:11Z",
+    "updated": "2026-12-11T03:55:30Z",
     "repo": "backblaze-b2-samples/diffusers-multi-tenant-lora-serving",
-    "fetchedAt": "2026-12-02T07:11:28.224Z"
+    "fetchedAt": "2026-12-25T07:04:30.912Z"
+  },
+  "djl-b2-capture-auto-labeling": {
+    "archived": false,
+    "description": "Java worker that runs DJL and ONNX Runtime object detection on images in a private Backblaze B2 bucket and hands finished batches to a consumer with scoped download tokens",
+    "forks": 0,
+    "lang": "Java",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-11T00:46:48Z",
+    "repo": "backblaze-b2-samples/djl-b2-capture-auto-labeling",
+    "fetchedAt": "2026-12-25T07:04:30.877Z"
   },
   "docling-rag-ingestion": {
     "archived": false,
@@ -823,9 +883,9 @@
     "license": "MIT",
     "openIssues": 0,
     "stars": 0,
-    "updated": "2026-11-28T02:53:04Z",
+    "updated": "2026-12-10T14:40:59Z",
     "repo": "backblaze-b2-samples/b2-far-region-bulk-ingest",
-    "fetchedAt": "2026-11-28T07:04:52.532Z"
+    "fetchedAt": "2026-12-25T07:04:30.923Z"
   },
   "fastdup-dataset-cleaning": {
     "archived": false,
@@ -869,11 +929,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 10,
     "stars": 0,
-    "updated": "2026-12-01T22:48:20Z",
+    "updated": "2026-12-24T09:11:35Z",
     "repo": "backblaze-b2-samples/flux-generated-image-storage",
-    "fetchedAt": "2026-12-02T07:11:28.280Z"
+    "fetchedAt": "2026-12-25T07:04:30.925Z"
   },
   "frigate-nvr-archive": {
     "archived": false,
@@ -893,11 +953,11 @@
     "forks": 33,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 39,
-    "stars": 541,
-    "updated": "2026-12-03T05:45:33Z",
+    "openIssues": 42,
+    "stars": 539,
+    "updated": "2026-12-10T05:44:50Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1013,11 +1073,11 @@
     "forks": 1,
     "lang": "Go",
     "license": "MIT",
-    "openIssues": 1,
+    "openIssues": 2,
     "stars": 0,
-    "updated": "2026-12-08T15:22:42Z",
+    "updated": "2026-12-22T06:35:10Z",
     "repo": "backblaze-b2-samples/b2-hf-model-mirror",
-    "fetchedAt": "2026-12-09T07:06:35.366Z"
+    "fetchedAt": "2026-12-25T07:04:30.903Z"
   },
   "iceberg-feature-store": {
     "archived": false,
@@ -1061,11 +1121,11 @@
     "forks": 1,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 2,
+    "openIssues": 6,
     "stars": 4,
-    "updated": "2026-11-17T01:18:28Z",
+    "updated": "2026-12-12T21:27:55Z",
     "repo": "backblaze-b2-samples/image-generation-prompt-flow",
-    "fetchedAt": "2026-11-17T07:05:23.112Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "image-to-3d-asset-library": {
     "archived": false,
@@ -1133,11 +1193,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 32,
+    "openIssues": 33,
     "stars": 0,
-    "updated": "2026-11-30T15:29:07Z",
+    "updated": "2026-12-10T21:30:42Z",
     "repo": "backblaze-b2-samples/kiss-icp-lidar-archive",
-    "fetchedAt": "2026-12-01T07:12:11.429Z"
+    "fetchedAt": "2026-12-25T07:04:30.916Z"
   },
   "label-studio-prelabeling-dataset-versioning": {
     "archived": false,
@@ -1145,11 +1205,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 11,
-    "stars": 0,
-    "updated": "2026-12-01T22:48:06Z",
+    "openIssues": 13,
+    "stars": 1,
+    "updated": "2026-12-22T06:33:21Z",
     "repo": "backblaze-b2-samples/label-studio-prelabeling-dataset-versioning",
-    "fetchedAt": "2026-12-02T07:11:28.700Z"
+    "fetchedAt": "2026-12-25T07:04:30.940Z"
   },
   "lama-batch-inpainting": {
     "archived": false,
@@ -1187,17 +1247,29 @@
     "repo": "backblaze-b2-samples/lerobot-b2-streaming",
     "fetchedAt": "2026-12-01T07:12:10.983Z"
   },
+  "lightly-b2-active-learning-selection": {
+    "archived": false,
+    "description": "Choose which images to label: a Python CLI that embeds an unlabeled image pool on Backblaze B2 with Lightly self-supervised learning and selects a diverse subset with farthest-point sampling.",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-10T14:46:38Z",
+    "repo": "backblaze-b2-samples/lightly-b2-active-learning-selection",
+    "fetchedAt": "2026-12-25T07:04:30.962Z"
+  },
   "litdata-small-file-packing": {
     "archived": false,
-    "description": "Pack millions of small robot camera, lidar and telemetry files into LitData chunks on Backblaze B2 (S3-compatible API), then stream shuffled batches into PyTorch training on CUDA, MPS or CPU. FastAPI and Next.js sample app with random item access and a benchmark of packed reads against one request per file.",
+    "description": "Python CLI that packs a folder of regular files into LitData chunks on Backblaze B2 (S3-compatible API) and streams them into PyTorch training. Includes a BridgeData V2 robotics example and a measured comparison with reading one object per file.",
     "forks": 0,
-    "lang": "TypeScript",
+    "lang": "Python",
     "license": "MIT",
-    "openIssues": 15,
+    "openIssues": 1,
     "stars": 0,
-    "updated": "2026-12-01T22:44:38Z",
+    "updated": "2026-12-24T20:14:49Z",
     "repo": "backblaze-b2-samples/litdata-small-file-packing",
-    "fetchedAt": "2026-12-02T07:11:28.212Z"
+    "fetchedAt": "2026-12-25T07:04:30.931Z"
   },
   "livekit-voice-agent-recording-retention": {
     "archived": false,
@@ -1205,11 +1277,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 13,
+    "openIssues": 14,
     "stars": 0,
-    "updated": "2026-12-01T22:45:22Z",
+    "updated": "2026-12-11T05:25:38Z",
     "repo": "backblaze-b2-samples/livekit-voice-agent-recording-retention",
-    "fetchedAt": "2026-12-02T07:11:28.300Z"
+    "fetchedAt": "2026-12-25T07:04:30.936Z"
   },
   "lora-training-studio": {
     "archived": false,
@@ -1229,23 +1301,35 @@
     "forks": 1,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 0,
+    "openIssues": 1,
     "stars": 3,
-    "updated": "2026-12-08T19:27:45Z",
+    "updated": "2026-12-22T09:17:16Z",
     "repo": "backblaze-labs/macos-meeting-notes",
-    "fetchedAt": "2026-12-09T07:06:34.963Z"
+    "fetchedAt": "2026-12-25T07:04:30.355Z"
+  },
+  "mcap-b2-robot-log-archive": {
+    "archived": false,
+    "description": "Python CLI that archives MCAP robot logs on Backblaze B2, indexes topics in Parquet and reads one topic with ranged GET requests",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-22T22:20:05Z",
+    "repo": "backblaze-b2-samples/mcap-b2-robot-log-archive",
+    "fetchedAt": "2026-12-25T07:04:31.011Z"
   },
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6731,
+    "forks": 6829,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 2323,
-    "stars": 29157,
-    "updated": "2026-12-09T07:04:07Z",
+    "openIssues": 1303,
+    "stars": 30080,
+    "updated": "2026-12-25T05:58:55Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1301,11 +1385,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 17,
+    "openIssues": 18,
     "stars": 0,
-    "updated": "2026-11-30T15:27:51Z",
+    "updated": "2026-12-13T20:19:16Z",
     "repo": "backblaze-b2-samples/mujoco-rollout-dataset",
-    "fetchedAt": "2026-12-01T07:12:11.428Z"
+    "fetchedAt": "2026-12-25T07:04:30.855Z"
   },
   "music-tagging-search": {
     "archived": false,
@@ -1390,6 +1474,18 @@
     "updated": "2026-11-30T15:28:02Z",
     "repo": "backblaze-b2-samples/nuscenes-sensor-data-lake",
     "fetchedAt": "2026-12-01T07:12:11.092Z"
+  },
+  "object-lock-incident-evidence": {
+    "archived": false,
+    "description": "Seal robot incident clips, telemetry, dataset and model versions with S3 Object Lock on Backblaze B2, and report reads from bucket access logs (Python, boto3).",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-10T14:49:16Z",
+    "repo": "backblaze-b2-samples/b2-object-lock-incident-evidence",
+    "fetchedAt": "2026-12-25T07:04:30.891Z"
   },
   "open3d-point-cloud-pipeline": {
     "archived": false,
@@ -1517,11 +1613,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 12,
+    "openIssues": 13,
     "stars": 0,
-    "updated": "2026-12-01T22:57:16Z",
+    "updated": "2026-12-11T07:16:07Z",
     "repo": "backblaze-b2-samples/qdrant-multitenant-rag-tiering",
-    "fetchedAt": "2026-12-02T07:11:28.259Z"
+    "fetchedAt": "2026-12-25T07:04:30.946Z"
   },
   "qwen-video-chapters": {
     "archived": false,
@@ -1534,6 +1630,18 @@
     "updated": "2026-11-30T15:28:08Z",
     "repo": "backblaze-b2-samples/qwen-video-chapters",
     "fetchedAt": "2026-12-01T07:12:10.983Z"
+  },
+  "ray-data-b2-batch-inference": {
+    "archived": false,
+    "description": "Label video stored in Backblaze B2 with Ray Data batch inference: OpenCLIP clip tags, RT-DETR keyframe boxes, resumable Parquet labels and verified delivery to a second bucket.",
+    "forks": 0,
+    "lang": "Python",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-24T15:33:46Z",
+    "repo": "backblaze-b2-samples/ray-data-b2-batch-inference",
+    "fetchedAt": "2026-12-25T07:04:30.941Z"
   },
   "rembg-product-background-removal": {
     "archived": false,
@@ -1589,11 +1697,23 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 17,
+    "openIssues": 18,
     "stars": 0,
-    "updated": "2026-11-30T15:29:14Z",
+    "updated": "2026-12-22T22:42:39Z",
     "repo": "backblaze-b2-samples/rosbag2-cloud-offload",
-    "fetchedAt": "2026-12-01T07:12:11.521Z"
+    "fetchedAt": "2026-12-25T07:04:30.914Z"
+  },
+  "rust-high-throughput-transfer": {
+    "archived": false,
+    "description": "Rust CLI and library for resumable parallel model weight staging with SHA-256 verification and cold-start reports on Backblaze B2.",
+    "forks": 0,
+    "lang": "Rust",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-17T19:01:42Z",
+    "repo": "backblaze-b2-samples/b2-rust-high-throughput-transfer",
+    "fetchedAt": "2026-12-25T07:04:30.935Z"
   },
   "sam2-mask-dataset-builder": {
     "archived": false,
@@ -1649,11 +1769,11 @@
     "forks": 0,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 19,
+    "openIssues": 20,
     "stars": 0,
-    "updated": "2026-11-30T15:28:16Z",
+    "updated": "2026-12-11T02:19:59Z",
     "repo": "backblaze-b2-samples/totalsegmentator-batch-pipeline",
-    "fetchedAt": "2026-12-01T07:12:11.424Z"
+    "fetchedAt": "2026-12-25T07:04:30.858Z"
   },
   "transformerjs-background-removal": {
     "archived": false,
@@ -1679,6 +1799,18 @@
     "repo": "backblaze-b2-samples/b2-transformers-video-object-detection",
     "fetchedAt": "2026-11-12T07:05:07.849Z"
   },
+  "transformersjs-b2-model-hosting": {
+    "archived": false,
+    "description": "Self-host Transformers.js ONNX models on Backblaze B2: upload a pinned Hugging Face revision with a SHA-256 manifest and load it in Node and the browser.",
+    "forks": 0,
+    "lang": "TypeScript",
+    "license": "MIT",
+    "openIssues": 0,
+    "stars": 0,
+    "updated": "2026-12-17T21:04:11Z",
+    "repo": "backblaze-b2-samples/transformersjs-b2-model-hosting",
+    "fetchedAt": "2026-12-25T07:04:30.991Z"
+  },
   "unsloth-lora-checkpoint-versioning": {
     "archived": false,
     "description": "Unsloth LoRA/QLoRA fine-tuning with full checkpoint versioning on Backblaze B2 — every dataset, per-epoch checkpoint, adapter, config, and metric is keyed under runs/<run_id>/. Real local fine-tunes of Llama/Qwen/Gemma on GPU (Unsloth) or CPU (transformers+PEFT); $0 per run, only B2 credentials.",
@@ -1699,9 +1831,9 @@
     "license": "MIT",
     "openIssues": 9,
     "stars": 16,
-    "updated": "2026-12-07T15:33:17Z",
+    "updated": "2026-12-21T13:26:19Z",
     "repo": "backblaze-b2-samples/vibe-coding-starter-kit",
-    "fetchedAt": "2026-12-09T07:06:34.957Z"
+    "fetchedAt": "2026-12-25T07:04:30.305Z"
   },
   "video-semantic-search": {
     "archived": false,
@@ -1757,11 +1889,11 @@
     "forks": 0,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 0,
+    "openIssues": 1,
     "stars": 5,
-    "updated": "2026-11-13T19:47:44Z",
+    "updated": "2026-12-16T21:59:16Z",
     "repo": "backblaze-b2-samples/b2-voice-ai-reference-architectures",
-    "fetchedAt": "2026-11-14T07:04:54.195Z"
+    "fetchedAt": "2026-12-25T07:04:30.843Z"
   },
   "voice-memo-ai-second-brain": {
     "archived": false,
@@ -1878,10 +2010,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 10,
-    "stars": 1,
+    "stars": 2,
     "updated": "2026-11-30T15:28:39Z",
     "repo": "backblaze-b2-samples/yt-dlp-vod-archiver",
-    "fetchedAt": "2026-12-07T07:07:21.019Z"
+    "fetchedAt": "2026-12-25T07:04:30.278Z"
   },
   "zeroshot-image-classifier": {
     "archived": false,
