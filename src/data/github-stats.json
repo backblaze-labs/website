@@ -290,14 +290,14 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 86,
+    "forks": 87,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 24,
+    "openIssues": 25,
     "stars": 21,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-26T07:04:43.938Z"
+    "fetchedAt": "2026-12-27T07:04:11.642Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -305,11 +305,11 @@
     "forks": 23,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 10,
+    "openIssues": 9,
     "stars": 14,
     "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-12-26T07:04:43.938Z"
+    "fetchedAt": "2026-12-27T07:04:11.642Z"
   },
   "awesome-image-generation": {
     "archived": false,
@@ -626,14 +626,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4112,
+    "forks": 4110,
     "lang": "Python",
     "license": "MIT",
     "openIssues": 621,
-    "stars": 17365,
+    "stars": 17370,
     "updated": "2026-12-25T20:14:57Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-26T07:04:43.938Z"
+    "fetchedAt": "2026-12-27T07:04:11.642Z"
   },
   "data-encryption": {
     "archived": false,
@@ -954,10 +954,10 @@
     "lang": "Python",
     "license": "MIT",
     "openIssues": 42,
-    "stars": 539,
+    "stars": 537,
     "updated": "2026-12-10T05:44:50Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-12-25T07:04:30.305Z"
+    "fetchedAt": "2026-12-27T07:04:11.642Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1322,14 +1322,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6853,
+    "forks": 6863,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 1300,
-    "stars": 30402,
-    "updated": "2026-12-26T02:26:07Z",
+    "openIssues": 1325,
+    "stars": 30561,
+    "updated": "2026-12-27T06:44:57Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-26T07:04:43.938Z"
+    "fetchedAt": "2026-12-27T07:04:11.642Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
