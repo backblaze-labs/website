@@ -221,11 +221,11 @@
     "forks": 0,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 7,
+    "openIssues": 8,
     "stars": 2,
-    "updated": "2026-12-21T14:45:57Z",
+    "updated": "2026-12-28T14:45:25Z",
     "repo": "backblaze-b2-samples/aistore-b2-cosmos-video-curation",
-    "fetchedAt": "2026-12-25T07:04:30.743Z"
+    "fetchedAt": "2026-12-29T07:04:26.698Z"
   },
   "aistore-b2-gr00t-robotics-training": {
     "archived": false,
@@ -235,9 +235,9 @@
     "license": "Apache-2.0",
     "openIssues": 6,
     "stars": 3,
-    "updated": "2026-12-21T20:46:59Z",
+    "updated": "2026-12-28T20:35:48Z",
     "repo": "backblaze-b2-samples/aistore-b2-gr00t-robotics-training",
-    "fetchedAt": "2026-12-25T07:04:30.907Z"
+    "fetchedAt": "2026-12-29T07:04:26.842Z"
   },
   "albumentations-dataset-augmentation": {
     "archived": false,
@@ -290,14 +290,14 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 87,
+    "forks": 88,
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 25,
     "stars": 21,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-27T07:04:11.642Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -317,11 +317,11 @@
     "forks": 34,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 12,
+    "openIssues": 14,
     "stars": 12,
     "updated": "2026-12-01T03:41:58Z",
     "repo": "backblaze-labs/awesome-image-generation",
-    "fetchedAt": "2026-12-25T07:04:30.305Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "awesome-ml-data-pipelines": {
     "archived": false,
@@ -354,22 +354,22 @@
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 0,
-    "stars": 9,
+    "stars": 10,
     "updated": "2026-12-01T03:42:51Z",
     "repo": "backblaze-labs/awesome-physical-ai",
-    "fetchedAt": "2026-12-25T07:04:30.305Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 91,
+    "forks": 92,
     "lang": null,
     "license": "CC0-1.0",
     "openIssues": 26,
-    "stars": 48,
+    "stars": 49,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-28T07:06:27.820Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "b2-action": {
     "archived": false,
@@ -377,11 +377,11 @@
     "forks": 3,
     "lang": "TypeScript",
     "license": "MIT",
-    "openIssues": 77,
+    "openIssues": 80,
     "stars": 9,
-    "updated": "2026-12-23T19:59:16Z",
+    "updated": "2026-12-28T23:34:57Z",
     "repo": "backblaze-labs/b2-action",
-    "fetchedAt": "2026-12-25T07:04:30.291Z"
+    "fetchedAt": "2026-12-29T07:04:26.030Z"
   },
   "b2-mcp": {
     "archived": false,
@@ -390,10 +390,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 58,
-    "stars": 52,
+    "stars": 53,
     "updated": "2026-12-27T18:34:53Z",
     "repo": "backblaze-labs/b2-mcp",
-    "fetchedAt": "2026-12-28T07:06:28.261Z"
+    "fetchedAt": "2026-12-29T07:04:26.619Z"
   },
   "b2-vscode": {
     "archived": false,
@@ -626,14 +626,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4111,
+    "forks": 4114,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 622,
-    "stars": 17378,
-    "updated": "2026-12-27T19:21:16Z",
+    "openIssues": 614,
+    "stars": 17382,
+    "updated": "2026-12-28T19:52:41Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-28T07:06:27.821Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "data-encryption": {
     "archived": false,
@@ -954,10 +954,10 @@
     "lang": "Python",
     "license": "MIT",
     "openIssues": 43,
-    "stars": 537,
+    "stars": 539,
     "updated": "2026-12-10T05:44:50Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-12-28T07:06:27.821Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1322,14 +1322,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6873,
+    "forks": 6877,
     "lang": "Python",
     "license": "Apache-2.0",
     "openIssues": 1315,
-    "stars": 30667,
-    "updated": "2026-12-28T07:01:09Z",
+    "stars": 30809,
+    "updated": "2026-12-29T04:31:17Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-28T07:06:27.821Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
@@ -1831,9 +1831,9 @@
     "license": "MIT",
     "openIssues": 9,
     "stars": 16,
-    "updated": "2026-12-21T13:26:19Z",
+    "updated": "2026-12-28T18:38:15Z",
     "repo": "backblaze-b2-samples/vibe-coding-starter-kit",
-    "fetchedAt": "2026-12-25T07:04:30.305Z"
+    "fetchedAt": "2026-12-29T07:04:26.031Z"
   },
   "video-semantic-search": {
     "archived": false,
