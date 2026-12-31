@@ -221,11 +221,11 @@
     "forks": 0,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 8,
+    "openIssues": 9,
     "stars": 2,
-    "updated": "2026-12-28T14:45:25Z",
+    "updated": "2026-12-30T16:15:14Z",
     "repo": "backblaze-b2-samples/aistore-b2-cosmos-video-curation",
-    "fetchedAt": "2026-12-29T07:04:26.698Z"
+    "fetchedAt": "2026-12-31T07:04:30.636Z"
   },
   "aistore-b2-gr00t-robotics-training": {
     "archived": false,
@@ -302,14 +302,14 @@
   "awesome-audio-generation": {
     "archived": false,
     "description": "A curated list of AI audio generation APIs, SDKs, and tools including text-to-speech, speech synthesis, music generation, voice cloning, sound design, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building audio applications.",
-    "forks": 23,
+    "forks": 24,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 9,
+    "openIssues": 10,
     "stars": 14,
     "updated": "2026-12-01T03:41:51Z",
     "repo": "backblaze-labs/awesome-audio-generation",
-    "fetchedAt": "2026-12-27T07:04:11.642Z"
+    "fetchedAt": "2026-12-31T07:04:30.134Z"
   },
   "awesome-image-generation": {
     "archived": false,
@@ -362,14 +362,14 @@
   "awesome-video-generation": {
     "archived": false,
     "description": "A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications.",
-    "forks": 94,
+    "forks": 98,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 27,
+    "openIssues": 32,
     "stars": 49,
     "updated": "2026-12-01T03:42:22Z",
     "repo": "backblaze-labs/awesome-video-generation",
-    "fetchedAt": "2026-12-30T07:04:32.309Z"
+    "fetchedAt": "2026-12-31T07:04:30.149Z"
   },
   "b2-action": {
     "archived": false,
@@ -626,14 +626,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4114,
+    "forks": 4115,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 616,
-    "stars": 17386,
-    "updated": "2026-12-29T16:54:49Z",
+    "openIssues": 618,
+    "stars": 17390,
+    "updated": "2026-12-30T10:21:26Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2026-12-30T07:04:32.311Z"
+    "fetchedAt": "2026-12-31T07:04:30.149Z"
   },
   "data-encryption": {
     "archived": false,
@@ -950,14 +950,14 @@
   "genblaze": {
     "archived": false,
     "description": "Genblaze is an open source Python SDK for orchestrating generative AI media pipelines across video, audio, and image providers with built in provenance for every output.",
-    "forks": 34,
+    "forks": 35,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 43,
-    "stars": 538,
-    "updated": "2026-12-10T05:44:50Z",
+    "openIssues": 44,
+    "stars": 539,
+    "updated": "2026-12-31T05:44:22Z",
     "repo": "backblaze-labs/genblaze",
-    "fetchedAt": "2026-12-30T07:04:32.311Z"
+    "fetchedAt": "2026-12-31T07:04:30.149Z"
   },
   "genblaze-gen-media-multi-provider-sample": {
     "archived": false,
@@ -1206,10 +1206,10 @@
     "lang": "TypeScript",
     "license": "MIT",
     "openIssues": 13,
-    "stars": 1,
+    "stars": 0,
     "updated": "2026-12-22T06:33:21Z",
     "repo": "backblaze-b2-samples/label-studio-prelabeling-dataset-versioning",
-    "fetchedAt": "2026-12-25T07:04:30.940Z"
+    "fetchedAt": "2026-12-31T07:04:30.603Z"
   },
   "lama-batch-inpainting": {
     "archived": false,
@@ -1322,14 +1322,14 @@
   "mlflow": {
     "archived": false,
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "forks": 6870,
+    "forks": 6875,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 1315,
-    "stars": 30892,
-    "updated": "2026-12-30T06:57:06Z",
+    "openIssues": 1306,
+    "stars": 30914,
+    "updated": "2026-12-31T06:30:21Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2026-12-30T07:04:32.311Z"
+    "fetchedAt": "2026-12-31T07:04:30.149Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
