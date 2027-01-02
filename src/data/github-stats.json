@@ -290,14 +290,14 @@
   "awesome-agent-infrastructure": {
     "archived": false,
     "description": "A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.",
-    "forks": 92,
+    "forks": 94,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 28,
+    "openIssues": 30,
     "stars": 21,
     "updated": "2026-12-01T04:04:07Z",
     "repo": "backblaze-labs/awesome-agent-infrastructure",
-    "fetchedAt": "2026-12-30T07:04:32.310Z"
+    "fetchedAt": "2027-01-02T07:03:57.268Z"
   },
   "awesome-audio-generation": {
     "archived": false,
@@ -350,14 +350,14 @@
   "awesome-physical-ai": {
     "archived": false,
     "description": "A curated list of physical AI tools: robotics foundation models, world models, simulators, teleoperation, sim-to-real, and embodied AI datasets for robot learning and autonomous systems.",
-    "forks": 4,
+    "forks": 5,
     "lang": null,
     "license": "CC0-1.0",
-    "openIssues": 0,
+    "openIssues": 1,
     "stars": 10,
     "updated": "2026-12-01T03:42:51Z",
     "repo": "backblaze-labs/awesome-physical-ai",
-    "fetchedAt": "2026-12-29T07:04:26.031Z"
+    "fetchedAt": "2027-01-02T07:03:57.073Z"
   },
   "awesome-video-generation": {
     "archived": false,
@@ -626,14 +626,14 @@
   "cvat": {
     "archived": false,
     "description": "CVAT is a leading data annotation platform for image, video, audio, and 3D datasets. It offers open-source, cloud, and enterprise products, as well as labeling services, with AI-assisted labeling, quality assurance, team collaboration, analytics, and developer APIs.",
-    "forks": 4115,
+    "forks": 4116,
     "lang": "Python",
     "license": "MIT",
-    "openIssues": 621,
-    "stars": 17390,
+    "openIssues": 626,
+    "stars": 17394,
     "updated": "2026-12-31T18:25:47Z",
     "repo": "cvat-ai/cvat",
-    "fetchedAt": "2027-01-01T07:04:26.308Z"
+    "fetchedAt": "2027-01-02T07:03:57.296Z"
   },
   "data-encryption": {
     "archived": false,
@@ -1325,11 +1325,11 @@
     "forks": 6882,
     "lang": "Python",
     "license": "Apache-2.0",
-    "openIssues": 1300,
-    "stars": 30926,
-    "updated": "2027-01-01T05:55:32Z",
+    "openIssues": 1298,
+    "stars": 30938,
+    "updated": "2027-01-02T05:09:18Z",
     "repo": "mlflow/mlflow",
-    "fetchedAt": "2027-01-01T07:04:26.310Z"
+    "fetchedAt": "2027-01-02T07:03:57.045Z"
   },
   "mmaction2-action-dataset-builder": {
     "archived": false,
